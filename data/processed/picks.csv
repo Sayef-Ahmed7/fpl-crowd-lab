@@ -1,0 +1,673 @@
+web_name,team_name,position,price,own_pct,net_buy_pct,proj_pts,fixtures,label,reason,pts_last3,ga_last3,xgi_last3,luck_last3,mins_r5,xgi90_r,chance_of_playing_next_round,news,element,team_full
+Haaland,MCI,FWD,15.8,78.8,-0.2396278887179321,17.669218970057806,3,Template pick,17.7 projected pts over 3 fixture(s); top 1% of FWDs; 79% owned — not having him is the risk,12.0,1.0,1.4700000000000002,-0.4700000000000002,87.8,0.6109339407744875,100.0,,411,Man City
+Gabriel,ARS,DEF,8.1,26.2,0.6915303862315128,14.532987173749035,3,Template pick,14.5 projected pts over 3 fixture(s); top 1% of DEFs; 26% owned — not having him is the risk,31.0,1.0,0.5600000000000002,0.43999999999999984,90.0,0.20199999999999999,,,4,Arsenal
+Palmer,CHE,MID,9.8,28.3,-0.11292450921441949,14.425587148509736,3,Template pick,14.4 projected pts over 3 fixture(s); top 1% of MIDs; 28% owned — not having him is the risk,9.0,1.0,1.37,-0.3700000000000001,87.2,0.3364678899082568,100.0,,154,Chelsea
+N.Jackson,AVL,FWD,7.1,31.3,2.819699126366286,13.558100993030536,3,Template pick,13.6 projected pts over 3 fixture(s); top 1% of FWDs; 31% owned — not having him is the risk,33.0,5.0,2.05,2.95,87.2,0.6357798165137615,,,166,Aston Villa
+Rogers,CHE,MID,8.2,54.0,0.34322721410444273,13.433036280342066,3,Template pick,13.4 projected pts over 3 fixture(s); top 1% of MIDs; 54% owned — not having him is the risk,12.0,1.0,1.12,-0.1200000000000001,88.6,0.32505643340857787,,,40,Chelsea
+Isak,LIV,FWD,9.3,25.1,0.9425902924925247,13.26435567408873,3,Template pick,13.3 projected pts over 3 fixture(s); top 3% of FWDs; 25% owned — not having him is the risk,19.0,2.0,1.19,0.81,66.8,0.41497005988023955,100.0,,379,Liverpool
+Rice,ARS,MID,7.5,13.7,0.15729247154529943,13.262183496728035,3,,13.3 projected pts over 3 fixture(s); top 1% of MIDs,14.0,1.0,1.17,-0.16999999999999993,82.2,0.39416058394160586,100.0,,13,Arsenal
+B.Fernandes,MUN,MID,11.6,20.4,-0.31826523489684694,13.181997939595849,3,Template pick,13.2 projected pts over 3 fixture(s); top 1% of MIDs; 20% owned — not having him is the risk,12.0,2.0,1.9500000000000002,0.04999999999999982,72.0,0.5575000000000001,,,426,Man Utd
+Ødegaard,ARS,MID,6.7,16.5,0.15247431174098425,12.964776146842354,3,Template pick,13.0 projected pts over 3 fixture(s); top 1% of MIDs; 16% owned — not having him is the risk,17.0,1.0,1.38,-0.3799999999999999,89.2,0.5004484304932736,,,15,Arsenal
+Barcola,LIV,MID,8.1,4.4,0.04146106517956801,12.71744237935467,3,Hidden gem,12.7 projected pts over 3 fixture(s); top 2% of MIDs; only 4.4% owned,12.0,2.0,1.1400000000000001,0.8599999999999999,82.2,0.4226277372262774,,,627,Liverpool
+Mbeumo,MUN,MID,7.9,19.0,-0.6873256083949056,12.485636385032619,3,Template pick,12.5 projected pts over 3 fixture(s); top 2% of MIDs; 19% owned — not having him is the risk,5.0,0.0,1.06,-1.06,88.4,0.417420814479638,,,427,Man Utd
+Barry,EVE,FWD,5.7,10.8,1.8019117604702526,12.403518702763375,3,,12.4 projected pts over 3 fixture(s); top 4% of FWDs,27.0,4.0,2.91,1.0899999999999999,86.8,0.8543778801843318,,,249,Everton
+Groß,BHA,MID,6.3,48.1,0.8946309342927456,12.137226237187296,3,Template pick,12.1 projected pts over 3 fixture(s); top 2% of MIDs; 48% owned — not having him is the risk,12.0,1.0,1.93,-0.9299999999999999,86.0,0.5483720930232558,,,124,Brighton
+Evanilson,BOU,FWD,6.5,23.9,1.854129234069048,12.11519425289855,3,Crowd trap,12.1 projected pts over 3 fixture(s); top 5% of FWDs; 3 G+A from 1.9 xGI in last 3 GWs — likely to cool off,24.0,3.0,1.94,1.06,82.6,0.8956416464891042,,,79,Bournemouth
+Doku,MCI,MID,7.5,4.5,-0.12520992775604964,12.019078710305386,3,Hidden gem,12.0 projected pts over 3 fixture(s); top 3% of MIDs; only 4.5% owned,6.0,0.0,1.3699999999999999,-1.3699999999999999,76.0,0.47368421052631576,100.0,,400,Man City
+Madueke,ARS,MID,6.2,0.5,0.03554059575212541,11.962526687192671,3,Hidden gem,12.0 projected pts over 3 fixture(s); top 3% of MIDs; only 0.5% owned,13.0,1.0,1.5499999999999998,-0.5499999999999998,81.0,0.5311111111111111,100.0,,16,Arsenal
+Van Hecke,TOT,DEF,5.1,14.8,1.5885881796138857,11.733729147514952,3,,11.7 projected pts over 3 fixture(s); top 1% of DEFs,26.0,1.0,1.2300000000000002,-0.2300000000000002,90.0,0.262,100.0,,112,Spurs
+Tavernier,BOU,MID,6.7,31.4,0.9622185154591814,11.658270237904603,3,Template pick,11.7 projected pts over 3 fixture(s); top 3% of MIDs; 31% owned — not having him is the risk,16.0,1.0,1.65,-0.6499999999999999,83.2,0.6576923076923077,,,68,Bournemouth
+Wirtz,LIV,MID,7.2,5.6,0.4528092360745403,11.51505712296376,3,,11.5 projected pts over 3 fixture(s); top 4% of MIDs,21.0,3.0,1.11,1.89,77.8,0.38406169665809775,100.0,,366,Liverpool
+De Cuyper,BHA,DEF,5.5,47.9,1.346737892462229,11.391388363205383,3,Template pick,11.4 projected pts over 3 fixture(s); top 1% of DEFs; 48% owned — not having him is the risk,16.0,1.0,1.2999999999999998,-0.2999999999999998,79.8,0.37894736842105264,,,115,Brighton
+Dewsbury-Hall,EVE,MID,6.7,7.2,0.43856810691123244,11.338301837681186,3,,11.3 projected pts over 3 fixture(s); top 4% of MIDs,15.0,1.0,0.8,0.19999999999999996,89.0,0.27303370786516856,,,236,Everton
+Raya,ARS,GK,6.2,47.6,0.3263014276331955,11.261476965037774,3,Template pick,11.3 projected pts over 3 fixture(s); top 1% of GKs; 48% owned — not having him is the risk,18.0,0.0,0.0,0.0,90.0,0.0,,,1,Arsenal
+Neto,CHE,MID,6.6,5.0,-0.1267922754408616,11.212226915840716,3,,11.2 projected pts over 3 fixture(s); top 4% of MIDs,7.0,0.0,0.73,-0.73,81.2,0.3458128078817734,,,156,Chelsea
+Konsa,ARS,DEF,4.8,24.7,1.183684964176715,11.153653278294144,3,Template pick,11.2 projected pts over 3 fixture(s); top 1% of DEFs; 25% owned — not having him is the risk,32.0,1.0,0.42,0.5800000000000001,90.0,0.086,100.0,,31,Arsenal
+Vuskovic,BHA,DEF,5.3,9.4,1.4170456893115437,11.088277321603174,3,,11.1 projected pts over 3 fixture(s); top 2% of DEFs,19.0,1.0,0.2,0.8,90.0,0.188,,,504,Brighton
+E.Le Fée,SUN,MID,5.7,2.8,0.10359043579277576,10.940351259542895,3,Hidden gem,10.9 projected pts over 3 fixture(s); top 5% of MIDs; only 2.8% owned,22.0,2.0,1.9999999999999998,2.220446049250313e-16,85.0,0.4849411764705882,,,542,Sunderland
+Hill,BOU,DEF,5.6,3.1,0.21591934222695702,10.888978739317364,3,Hidden gem,10.9 projected pts over 3 fixture(s); top 2% of DEFs; only 3.1% owned,21.0,0.0,0.37,-0.37,90.0,0.106,,,60,Bournemouth
+Kudus,TOT,MID,6.6,2.0,0.07397030946809294,10.83064644037286,3,Hidden gem,10.8 projected pts over 3 fixture(s); top 5% of MIDs; only 2.0% owned,12.0,1.0,1.1800000000000002,-0.18000000000000016,82.2,0.35036496350364965,100.0,,512,Spurs
+Calvert-Lewin,LEE,FWD,6.0,17.5,-0.9838913449848645,10.75680595167779,3,Template pick,10.8 projected pts over 3 fixture(s); top 6% of FWDs; 18% owned — not having him is the risk,6.0,0.0,0.9,-0.9,88.8,0.31418918918918914,100.0,,346,Leeds
+A.Becker,LIV,GK,5.5,4.1,-0.0012445431228858325,10.609445708751167,3,Hidden gem,10.6 projected pts over 3 fixture(s); top 1% of GKs; only 4.1% owned,12.0,0.0,0.01,-0.01,90.0,0.002,,,350,Liverpool
+Rudoni,COV,MID,4.9,1.2,0.1394866152942971,10.586808609235405,3,Hidden gem,10.6 projected pts over 3 fixture(s); top 5% of MIDs; only 1.2% owned,13.0,1.0,0.8999999999999997,0.10000000000000031,86.6,0.3907621247113163,100.0,,183,Coventry City
+Mac Allister,LIV,MID,5.4,1.3,0.039398679433071494,10.549793057364973,3,Hidden gem,10.5 projected pts over 3 fixture(s); top 6% of MIDs; only 1.3% owned,13.0,1.0,0.5900000000000001,0.4099999999999999,90.0,0.28600000000000003,,,372,Liverpool
+Rayan,BOU,MID,6.3,2.4,0.004311452961425919,10.528695065384406,3,Hidden gem,10.5 projected pts over 3 fixture(s); top 6% of MIDs; only 2.4% owned,15.0,1.0,1.0799999999999998,-0.07999999999999985,88.0,0.38863636363636367,,,67,Bournemouth
+Enciso,IPS,MID,5.5,1.1,0.007902848830325035,10.517835263986326,3,Hidden gem,10.5 projected pts over 3 fixture(s); top 6% of MIDs; only 1.1% owned,19.0,2.0,1.28,0.72,82.4,0.454368932038835,100.0,,591,Ipswich Town
+Barnes,NEW,MID,6.1,6.6,-0.36499782916120993,10.517063515462308,3,,10.5 projected pts over 3 fixture(s); top 7% of MIDs,12.0,1.0,1.05,-0.050000000000000044,87.2,0.4252293577981651,,,453,Newcastle
+Iwobi,FUL,MID,5.4,1.5,-0.030900227822508237,10.428753702577097,3,Hidden gem,10.4 projected pts over 3 fixture(s); top 7% of MIDs; only 1.5% owned,11.0,1.0,1.28,-0.28,82.6,0.5840193704600485,,,261,Fulham
+Tarkowski,EVE,DEF,6.2,19.3,-0.21972408834549367,10.413134748157466,3,Template pick,10.4 projected pts over 3 fixture(s); top 3% of DEFs; 19% owned — not having him is the risk,10.0,0.0,0.01,-0.01,90.0,0.014,,,229,Everton
+Jacquet,LIV,DEF,5.1,4.7,0.07631716221410621,10.405599676616085,3,Hidden gem,10.4 projected pts over 3 fixture(s); top 3% of DEFs; only 4.7% owned,14.0,0.0,0.33000000000000007,-0.33000000000000007,89.4,0.12885906040268458,100.0,,362,Liverpool
+Muharemović,LEE,DEF,5.1,6.4,0.27727531818522855,10.398442829408364,3,,10.4 projected pts over 3 fixture(s); top 4% of DEFs,22.0,0.0,0.13,-0.13,90.0,0.06999999999999999,,,334,Leeds
+Gibbs-White,NFO,MID,7.8,9.3,-0.0986833800511116,10.391502004699309,3,,10.4 projected pts over 3 fixture(s); top 7% of MIDs,9.0,1.0,1.3800000000000001,-0.3800000000000001,72.0,0.48000000000000004,100.0,,480,Nott'm Forest
+Tonali,TOT,MID,5.3,2.0,-0.02978902860564589,10.35783961860721,3,Hidden gem,10.4 projected pts over 3 fixture(s); top 8% of MIDs; only 2.0% owned,9.0,0.0,0.26,-0.26,90.0,0.18000000000000005,100.0,,455,Spurs
+McBurnie,HUL,FWD,5.5,1.7,-0.03810968834151117,10.244544094573438,3,Hidden gem,10.2 projected pts over 3 fixture(s); top 8% of FWDs; only 1.7% owned,22.0,3.0,1.0300000000000002,1.9699999999999998,89.0,0.2265168539325843,,,295,Hull City
+Murillo,NFO,DEF,5.5,2.0,-1.7779187469797607e-05,10.208220308938063,3,Hidden gem,10.2 projected pts over 3 fixture(s); top 4% of DEFs; only 2.0% owned,8.0,0.0,0.43000000000000005,-0.43000000000000005,90.0,0.224,100.0,,472,Nott'm Forest
+Trafford,LEE,GK,5.0,6.5,0.15112309349327965,10.160208608070707,3,,10.2 projected pts over 3 fixture(s); top 3% of GKs,22.0,0.0,0.01,-0.01,90.0,0.004,,,385,Leeds
+Bogle,LEE,DEF,4.8,11.2,0.18644144940203258,10.156443526689886,3,,10.2 projected pts over 3 fixture(s); top 5% of DEFs,13.0,0.0,0.6000000000000001,-0.6000000000000001,89.0,0.2265168539325843,,,330,Leeds
+Pickford,EVE,GK,5.5,8.5,-0.06288498608067414,10.14223724310589,3,,10.1 projected pts over 3 fixture(s); top 4% of GKs,11.0,0.0,0.02,-0.02,90.0,0.004,,,226,Everton
+Silva,BOU,DEF,5.1,3.7,0.17056463499150332,10.133588545997448,3,Hidden gem,10.1 projected pts over 3 fixture(s); top 5% of DEFs; only 3.7% owned,19.0,0.0,0.02,-0.02,90.0,0.106,,,566,Bournemouth
+Garner,EVE,MID,6.0,0.2,-0.0028535595889025156,10.124441744633263,3,Hidden gem,10.1 projected pts over 3 fixture(s); top 8% of MIDs; only 0.2% owned,8.0,0.0,0.47,-0.47,90.0,0.168,100.0,,239,Everton
+Ayari,BHA,MID,5.5,2.4,0.21764392341152736,10.07159057569707,3,Hidden gem,10.1 projected pts over 3 fixture(s); top 8% of MIDs; only 2.4% owned,15.0,1.0,1.1999999999999997,-0.19999999999999973,81.6,0.3661764705882353,100.0,,129,Brighton
+Truffert,BOU,DEF,5.4,3.3,0.0415855194918566,10.055501697311687,3,Hidden gem,10.1 projected pts over 3 fixture(s); top 5% of DEFs; only 3.3% owned,18.0,1.0,0.39,0.61,88.6,0.16252821670428894,,,61,Bournemouth
+McGinn,AVL,MID,5.4,3.6,0.34102259485818787,9.87424196526835,3,Hidden gem,9.9 projected pts over 3 fixture(s); top 9% of MIDs; only 3.6% owned,16.0,3.0,2.07,0.9300000000000002,71.2,0.7660112359550562,,,45,Aston Villa
+Calafiori,ARS,DEF,5.9,48.7,0.3132248352491593,9.864265766347064,3,Template pick,9.9 projected pts over 3 fixture(s); top 6% of DEFs; 49% owned — not having him is the risk,13.0,0.0,0.029999999999999888,-0.029999999999999888,70.2,0.241025641025641,100.0,,8,Arsenal
+Donnarumma,MCI,GK,5.4,7.1,-0.18534802937264006,9.802662297945256,3,,9.8 projected pts over 3 fixture(s); top 5% of GKs,4.0,0.0,0.0,0.0,90.0,0.0,,,384,Man City
+Verbruggen,BHA,GK,4.7,24.0,0.3194564404573234,9.7944640288408,3,Template pick,9.8 projected pts over 3 fixture(s); top 7% of GKs; 24% owned — not having him is the risk,19.0,0.0,0.0,0.0,90.0,0.002,,,109,Brighton
+Kinsky,TOT,GK,4.4,15.6,0.11868496595463392,9.787485269302648,3,Template pick,9.8 projected pts over 3 fixture(s); top 8% of GKs; 16% owned — not having him is the risk,17.0,0.0,0.0,0.0,90.0,0.0,,,496,Spurs
+Cunha,MUN,MID,7.8,5.6,-0.013236605071264318,9.769379472626984,3,,9.8 projected pts over 3 fixture(s); top 9% of MIDs,8.0,1.0,1.02,-0.020000000000000018,59.2,0.4043918918918919,,,428,Man Utd
+Pinnock,COV,DEF,4.5,0.1,0.002666878120469641,9.735445615970336,3,Hidden gem,9.7 projected pts over 3 fixture(s); top 6% of DEFs; only 0.1% owned,11.0,0.0,0.18,-0.18,90.0,0.052,,,91,Coventry City
+Rúben,MCI,DEF,5.5,2.0,-0.009067385609596778,9.70267950488274,3,Hidden gem,9.7 projected pts over 3 fixture(s); top 7% of DEFs; only 2.0% owned,4.0,0.0,0.06,-0.06,90.0,0.076,,,390,Man City
+Cherki,MCI,MID,7.9,33.5,0.17628064376304325,9.659198533631864,3,Template pick,9.7 projected pts over 3 fixture(s); top 9% of MIDs; 34% owned — not having him is the risk,10.0,1.0,0.78,0.21999999999999997,52.0,0.5261538461538462,,,399,Man City
+Gomez,BHA,MID,5.0,4.3,0.27574630806282596,9.562627899192947,3,Hidden gem,9.6 projected pts over 3 fixture(s); top 10% of MIDs; only 4.3% owned,14.0,1.0,0.63,0.37,88.0,0.19022727272727272,,,127,Brighton
+Araujo,LIV,DEF,5.5,4.4,0.2398945765299791,9.549949486506765,3,Hidden gem,9.5 projected pts over 3 fixture(s); top 7% of DEFs; only 4.4% owned,21.0,0.0,1.12,-1.12,75.8,0.26833773087071233,,,579,Liverpool
+Justin,LEE,DEF,4.5,2.4,0.05890244808743946,9.48896144035219,3,Hidden gem,9.5 projected pts over 3 fixture(s); top 8% of DEFs; only 2.4% owned,17.0,0.0,0.74,-0.74,86.2,0.21299303944315545,,,332,Leeds
+N.Williams,NFO,DEF,4.9,5.3,-0.07555265715290492,9.454670765852482,3,,9.5 projected pts over 3 fixture(s); top 8% of DEFs,11.0,1.0,0.56,0.43999999999999995,88.6,0.2234762979683973,100.0,,469,Nott'm Forest
+Wharton,CRY,MID,5.3,0.6,-0.00883625617248941,9.439635076258314,3,Hidden gem,9.4 projected pts over 3 fixture(s); top 10% of MIDs; only 0.6% owned,8.0,0.0,0.48,-0.48,89.4,0.2134228187919463,100.0,,210,Crystal Palace
+McAtee,NFO,MID,5.5,0.1,-0.0005422652178288269,9.313078246895458,3,Hidden gem,9.3 projected pts over 3 fixture(s); top 10% of MIDs; only 0.1% owned,9.0,0.0,0.89,-0.89,83.6,0.25406698564593305,,,486,Nott'm Forest
+Ajer,BRE,DEF,4.5,4.0,-0.03634954878200121,9.307360877764737,3,Hidden gem,9.3 projected pts over 3 fixture(s); top 9% of DEFs; only 4.0% owned,12.0,0.0,0.15000000000000002,-0.15000000000000002,90.0,0.104,,,87,Brentford
+Roefs,SUN,GK,4.8,1.9,-0.01894372424906935,9.2306596496543,3,Hidden gem,9.2 projected pts over 3 fixture(s); top 9% of GKs; only 1.9% owned,19.0,0.0,0.01,-0.01,90.0,0.003999999999999999,,,529,Sunderland
+Enzo,MCI,MID,6.9,3.6,-0.09033605153404163,9.227321867879985,3,Hidden gem,9.2 projected pts over 3 fixture(s); top 11% of MIDs; only 3.6% owned,6.0,0.0,1.32,-1.32,69.8,0.5441260744985674,,,155,Man City
+Hall,NEW,DEF,5.2,18.2,-0.5816638972618984,9.211595249208983,3,Template pick,9.2 projected pts over 3 fixture(s); top 9% of DEFs; 18% owned — not having him is the risk,11.0,0.0,0.33999999999999997,-0.33999999999999997,90.0,0.094,,,449,Newcastle
+Tzolakis,HUL,GK,4.7,13.5,-0.0958209308684742,9.146008355854082,3,,9.1 projected pts over 3 fixture(s); top 11% of GKs,10.0,0.0,0.0,0.0,90.0,0.0,,,572,Hull City
+Kelleher,BRE,GK,5.0,5.9,-0.053479795909151195,9.098977367221924,3,,9.1 projected pts over 3 fixture(s); top 12% of GKs,11.0,0.0,0.03,-0.03,90.0,0.006,,,82,Brentford
+Petrović,BOU,GK,4.5,3.2,0.01937931434207939,9.074232477666186,3,Hidden gem,9.1 projected pts over 3 fixture(s); top 13% of GKs; only 3.2% owned,15.0,0.0,0.0,0.0,90.0,0.0,,,57,Bournemouth
+Horníček,NEW,GK,5.0,1.2,-0.03273148413189739,9.049018673348282,3,Hidden gem,9.0 projected pts over 3 fixture(s); top 15% of GKs; only 1.2% owned,14.0,0.0,0.0,0.0,90.0,0.0,,,567,Newcastle
+Rushworth,COV,GK,4.5,0.8,-0.00801841354887872,8.997865617223198,3,,9.0 projected pts over 3 fixture(s); top 16% of GKs,6.0,0.0,0.0,0.0,90.0,0.002,,,110,Coventry City
+Ampadu,LEE,MID,5.3,0.7,-0.011903166011029497,8.981257101658,3,Hidden gem,9.0 projected pts over 3 fixture(s); top 11% of MIDs; only 0.7% owned,8.0,0.0,0.3,-0.3,90.0,0.082,,,338,Leeds
+Suzuki,AVL,GK,5.0,3.1,0.0808419654251697,8.944945291018866,3,,8.9 projected pts over 3 fixture(s); top 17% of GKs,5.0,0.0,0.0,0.0,90.0,0.0,,,597,Aston Villa
+Havertz,ARS,FWD,7.4,6.0,-0.12593887444231133,8.80137939916785,3,,8.8 projected pts over 3 fixture(s); top 9% of FWDs,12.0,1.0,0.67,0.32999999999999996,58.8,0.36428571428571427,100.0,,26,Arsenal
+Dasilva,COV,DEF,4.0,1.4,-0.01075640841922755,8.800917758916437,3,Hidden gem,8.8 projected pts over 3 fixture(s); top 10% of DEFs; only 1.4% owned,5.0,0.0,0.2,-0.2,90.0,0.054000000000000006,,,176,Coventry City
+Richards,CRY,DEF,4.9,0.5,-0.004649257523352074,8.799040401837697,3,Hidden gem,8.8 projected pts over 3 fixture(s); top 10% of DEFs; only 0.5% owned,7.0,0.0,0.09,-0.09,90.0,0.036,,,202,Crystal Palace
+Delap,NFO,FWD,5.3,1.6,0.18543692530998904,8.734371341265074,3,Hidden gem,8.7 projected pts over 3 fixture(s); top 10% of FWDs; only 1.6% owned,17.0,2.0,0.81,1.19,80.2,0.4982543640897756,,,167,Nott'm Forest
+Mitchell,CRY,DEF,4.5,4.6,-0.08005079158276371,8.720232851306887,3,Hidden gem,8.7 projected pts over 3 fixture(s); top 11% of DEFs; only 4.6% owned,5.0,0.0,0.68,-0.68,90.0,0.13999999999999999,,,204,Crystal Palace
+Bassey,FUL,DEF,4.5,1.3,-0.023006268585918102,8.693956272300598,3,Hidden gem,8.7 projected pts over 3 fixture(s); top 11% of DEFs; only 1.3% owned,11.0,0.0,0.15000000000000005,-0.15000000000000005,90.0,0.068,,,257,Fulham
+Ndiaye,MCI,MID,5.8,5.4,-0.09622985218027955,8.659594551861653,3,,8.7 projected pts over 3 fixture(s); top 11% of MIDs,9.0,1.0,0.96,0.040000000000000036,76.2,0.45354330708661417,,,237,Man City
+Bobb,FUL,MID,5.5,0.5,-0.007698388174422363,8.636674215907753,3,Hidden gem,8.6 projected pts over 3 fixture(s); top 12% of MIDs; only 0.5% owned,16.0,1.0,0.92,0.07999999999999996,77.2,0.4336787564766839,,,264,Fulham
+Affengruber,FUL,DEF,4.5,0.6,-0.014756725599932014,8.624443773569176,3,Hidden gem,8.6 projected pts over 3 fixture(s); top 11% of DEFs; only 0.6% owned,11.0,0.0,0.23,-0.23,90.0,0.06599999999999999,100.0,,650,Fulham
+Virgil,LIV,DEF,6.4,14.8,-0.2031538856236423,8.617349944620004,3,,8.6 projected pts over 3 fixture(s); top 12% of DEFs; ⚠ 75% chance of playing,14.0,0.0,0.32999999999999996,-0.32999999999999996,90.0,0.082,75.0,Unspecified injury - 75% chance of playing,356,Liverpool
+Leno,FUL,GK,4.5,4.4,-0.040145405306802995,8.601578779096254,3,,8.6 projected pts over 3 fixture(s); top 19% of GKs,13.0,0.0,0.0,0.0,90.0,0.0,,,250,Fulham
+Marmoush,TOT,FWD,7.0,2.5,-0.06220048736308693,8.577688298423574,3,Hidden gem,8.6 projected pts over 3 fixture(s); top 11% of FWDs; only 2.5% owned,6.0,0.0,0.75,-0.75,62.8,0.24076433121019108,100.0,,401,Spurs
+Henderson,CHE,MID,4.9,1.3,-0.06652971951198264,8.555799180404652,3,Hidden gem,8.6 projected pts over 3 fixture(s); top 12% of MIDs; only 1.3% owned,4.0,0.0,0.22,-0.22,71.2,0.24522471910112362,100.0,,101,Chelsea
+Anderson,MCI,MID,6.2,3.6,-0.06509849492066394,8.555316637582846,3,Hidden gem,8.6 projected pts over 3 fixture(s); top 12% of MIDs; only 3.6% owned,7.0,0.0,0.8,-0.8,74.6,0.23404825737265414,100.0,,481,Man City
+Kamara,AVL,MID,5.0,0.4,0.004151440274197741,8.540443209604046,3,Hidden gem,8.5 projected pts over 3 fixture(s); top 13% of MIDs; only 0.4% owned,10.0,0.0,0.08000000000000003,-0.08000000000000003,87.6,0.045205479452054796,100.0,,47,Aston Villa
+Kerkez,LIV,DEF,5.3,1.8,-0.016054606285227237,8.53245227613046,3,Hidden gem,8.5 projected pts over 3 fixture(s); top 12% of DEFs; only 1.8% owned,9.0,0.0,0.34,-0.34,87.4,0.07620137299771167,,,358,Liverpool
+Kamada,CRY,MID,5.0,0.6,-0.00950297570260682,8.527212346287051,3,Hidden gem,8.5 projected pts over 3 fixture(s); top 13% of MIDs; only 0.6% owned,6.0,0.0,0.71,-0.71,87.2,0.22706422018348627,,,214,Crystal Palace
+Adams,BOU,MID,5.0,0.3,-0.0003555837493959521,8.524827714682445,3,Hidden gem,8.5 projected pts over 3 fixture(s); top 13% of MIDs; only 0.3% owned,10.0,0.0,0.05,-0.05,89.6,0.042187499999999996,100.0,,73,Bournemouth
+Branthwaite,EVE,DEF,5.5,2.2,0.012934358884277757,8.508768927348362,3,Hidden gem,8.5 projected pts over 3 fixture(s); top 13% of DEFs; only 2.2% owned,12.0,0.0,0.25,-0.25,69.8,0.10057306590257879,100.0,,230,Everton
+Kostoulas,BHA,FWD,5.8,9.8,-0.4576273958788554,8.480646558098687,3,,8.5 projected pts over 3 fixture(s); top 13% of FWDs,6.0,0.0,0.8600000000000001,-0.8600000000000001,74.2,0.33962264150943394,,,138,Brighton
+Kayode,BRE,DEF,4.5,6.5,-0.09405190171522933,8.465469665906083,3,,8.5 projected pts over 3 fixture(s); top 13% of DEFs,10.0,0.0,0.21000000000000002,-0.21000000000000002,90.0,0.074,,,88,Brentford
+Lindelöf,AVL,DEF,4.5,0.6,0.03236701078876654,8.463071545425759,3,Hidden gem,8.5 projected pts over 3 fixture(s); top 14% of DEFs; only 0.6% owned,6.0,0.0,0.010000000000000056,-0.010000000000000056,90.0,0.002000000000000011,,,37,Aston Villa
+George,EVE,MID,5.5,0.5,-0.01075640841922755,8.459073066099798,3,Hidden gem,8.5 projected pts over 3 fixture(s); top 14% of MIDs; only 0.5% owned,9.0,1.0,1.0699999999999998,-0.06999999999999984,65.6,0.29908536585365847,,,242,Everton
+Solanke,TOT,FWD,5.8,1.4,-0.055888875811308775,8.368872663950192,3,Hidden gem,8.4 projected pts over 3 fixture(s); top 14% of FWDs; only 1.4% owned,4.0,0.0,0.42,-0.42,63.4,0.4173501577287066,,,526,Spurs
+Yeremy,CRY,MID,5.5,0.3,-0.001306770279030124,8.313862435346609,3,Hidden gem,8.3 projected pts over 3 fixture(s); top 14% of MIDs; only 0.3% owned,3.0,0.0,1.13,-1.13,75.4,0.40583554376657827,,,211,Crystal Palace
+Sels,NFO,GK,5.0,1.3,-0.014116674851019298,8.294238314047142,3,,8.3 projected pts over 3 fixture(s); top 20% of GKs,5.0,0.0,0.0,0.0,90.0,0.002,,,467,Nott'm Forest
+Ajayi,HUL,DEF,4.2,11.9,-0.10807968062889965,8.18042151155501,3,,8.2 projected pts over 3 fixture(s); top 14% of DEFs,12.0,0.0,0.13,-0.13,85.6,0.03154205607476635,100.0,,279,Hull City
+Hume,SUN,DEF,4.2,1.7,-0.020010475497257204,8.159990888920081,3,Hidden gem,8.2 projected pts over 3 fixture(s); top 15% of DEFs; only 1.7% owned,13.0,0.0,0.4,-0.4,86.8,0.09539170506912442,,,534,Sunderland
+N.Gonzalez,NEW,MID,5.5,0.2,-0.004613699148412479,8.118365025509535,3,Hidden gem,8.1 projected pts over 3 fixture(s); top 14% of MIDs; only 0.2% owned,9.0,0.0,0.15000000000000002,-0.15000000000000002,78.6,0.1099236641221374,100.0,,405,Newcastle
+Bruno G.,ARS,MID,6.7,2.2,-0.07065449100497569,8.11317333551775,3,,8.1 projected pts over 3 fixture(s); top 15% of MIDs,7.0,0.0,0.29000000000000004,-0.29000000000000004,52.6,0.16425855513307988,100.0,,452,Arsenal
+King,FUL,MID,5.5,3.3,-0.18970393030274044,8.084682078076629,3,,8.1 projected pts over 3 fixture(s); top 15% of MIDs,11.0,1.0,0.5800000000000001,0.41999999999999993,76.2,0.3236220472440945,100.0,,268,Fulham
+Ouattara,IPS,DEF,4.0,1.1,0.008551789172972647,8.062574053951971,3,,8.1 projected pts over 3 fixture(s); top 15% of DEFs,10.0,2.0,0.36,1.6400000000000001,90.0,0.126,,,592,Ipswich Town
+van Ewijk,COV,DEF,3.9,6.9,-0.03922088755837352,8.05785498092784,3,,8.1 projected pts over 3 fixture(s); top 16% of DEFs,7.0,0.0,0.17000000000000004,-0.17000000000000004,90.0,0.05800000000000001,100.0,,175,Coventry City
+Gonzalo,FUL,FWD,5.9,3.6,-0.21707498941249387,8.049225166790952,3,,8.0 projected pts over 3 fixture(s); top 15% of FWDs,6.0,0.0,0.62,-0.62,78.8,0.434010152284264,,,569,Fulham
+Robertson,TOT,DEF,4.3,2.7,0.08783807569453507,8.000861082819174,3,,8.0 projected pts over 3 fixture(s); top 16% of DEFs,16.0,0.0,1.1400000000000001,-1.1400000000000001,59.6,0.35033557046979863,100.0,,502,Spurs
+Armstrong,EVE,MID,5.0,0.3,-0.006596078551294912,7.9961218200163895,3,,8.0 projected pts over 3 fixture(s); top 15% of MIDs,9.0,0.0,0.65,-0.65,82.6,0.2026634382566586,100.0,,244,Everton
+Smith,BOU,DEF,4.5,0.2,0.006596078551294912,7.969902381369033,3,,8.0 projected pts over 3 fixture(s); top 16% of DEFs,13.0,0.0,0.05,-0.05,82.6,0.20266343825665858,,,64,Bournemouth
+Lammens,MUN,GK,4.8,7.2,-0.17107134183439257,7.931866787678029,3,,7.9 projected pts over 3 fixture(s); top 21% of GKs,5.0,0.0,0.04,-0.04,90.0,0.008,,,412,Man Utd
+Van de Ven,TOT,DEF,5.0,3.9,-0.0024624174645669684,7.870352639692623,3,,7.9 projected pts over 3 fixture(s); top 17% of DEFs,12.0,0.0,0.11,-0.11,75.2,0.050265957446808514,100.0,,503,Spurs
+O'Shea,IPS,DEF,4.0,2.8,-0.04040320352511506,7.846852499548703,3,,7.8 projected pts over 3 fixture(s); top 17% of DEFs,4.0,0.0,0.03,-0.03,90.0,0.060000000000000005,,,304,Ipswich Town
+Lewis-Potter,BRE,MID,5.5,1.8,-0.0489727718855575,7.840230951554266,3,,7.8 projected pts over 3 fixture(s); top 16% of MIDs,6.0,0.0,0.17000000000000004,-0.17000000000000004,73.4,0.10544959128065397,,,86,Brentford
+Gray,TOT,MID,4.9,0.2,0.0013423286539697191,7.837856676598521,3,,7.8 projected pts over 3 fixture(s); top 16% of MIDs,10.0,1.0,0.29000000000000004,0.71,81.0,0.09777777777777778,,,522,Spurs
+Schade,BRE,MID,6.1,12.8,-0.49498146875290017,7.826022765679189,3,,7.8 projected pts over 3 fixture(s); top 16% of MIDs,6.0,0.0,0.51,-0.51,66.0,0.25636363636363635,100.0,,94,Brentford
+Caicedo,CHE,MID,5.3,1.0,-0.010658622888143664,7.820691436136206,3,,7.8 projected pts over 3 fixture(s); top 17% of MIDs,8.0,0.0,0.07,-0.07,85.4,0.02950819672131148,100.0,,159,Chelsea
+Ndoye,NFO,MID,5.5,0.5,-0.01905928896762303,7.792444219274566,3,,7.8 projected pts over 3 fixture(s); top 17% of MIDs,4.0,0.0,0.65,-0.65,60.0,0.453,100.0,,483,Nott'm Forest
+Dunk,BHA,DEF,4.5,1.5,0.024384155614827416,7.695925594562212,3,,7.7 projected pts over 3 fixture(s); top 18% of DEFs,12.0,0.0,0.06999999999999999,-0.06999999999999999,77.8,0.018508997429305913,100.0,,116,Brighton
+Matheus N.,MCI,DEF,5.9,1.0,0.004889276554194341,7.671203729195228,3,,7.7 projected pts over 3 fixture(s); top 18% of DEFs,3.0,0.0,0.63,-0.63,60.0,0.20099999999999998,100.0,,389,Man City
+Egan,HUL,DEF,4.1,6.6,-0.12953915990494536,7.641721313654224,3,,7.6 projected pts over 3 fixture(s); top 19% of DEFs,7.0,0.0,0.22999999999999998,-0.22999999999999998,81.0,0.09555555555555556,,,277,Hull City
+Charles,FUL,MID,5.0,0.1,-0.002311294371073689,7.610185492612544,3,,7.6 projected pts over 3 fixture(s); top 17% of MIDs,6.0,0.0,0.78,-0.78,86.0,0.23651162790697675,,,580,Fulham
+J.Timber,ARS,DEF,6.5,1.0,0.087669173413572,7.561913978078989,3,,7.6 projected pts over 3 fixture(s); top 19% of DEFs,11.0,0.0,0.44000000000000006,-0.44000000000000006,46.2,0.21818181818181823,100.0,,5,Arsenal
+Gakpo,LIV,MID,7.1,7.0,-0.0868691099774311,7.521946920920947,3,,7.5 projected pts over 3 fixture(s); top 18% of MIDs,8.0,0.0,0.7999999999999998,-0.7999999999999998,46.2,0.3116883116883116,100.0,,367,Liverpool
+Colwill,CHE,DEF,4.8,0.9,-0.0003911421243355473,7.507745874372933,3,,7.5 projected pts over 3 fixture(s); top 20% of DEFs,9.0,0.0,0.26,-0.26,81.0,0.057777777777777775,,,149,Chelsea
+Muñoz,NFO,DEF,5.2,4.2,-0.06984553797509989,7.486104529107644,3,,7.5 projected pts over 3 fixture(s); top 20% of DEFs,9.0,1.0,0.33999999999999997,0.66,75.8,0.23034300791556728,,,201,Nott'm Forest
+Fernandes,TOT,MID,5.6,0.7,0.008711801860200827,7.467584028956878,3,,7.5 projected pts over 3 fixture(s); top 18% of MIDs,15.0,1.0,0.78,0.21999999999999997,52.8,0.2863636363636363,,,525,Spurs
+Sakamoto,COV,MID,4.8,0.1,0.0015201205286676951,7.3815390729389625,3,,7.4 projected pts over 3 fixture(s); top 18% of MIDs,10.0,1.0,0.43000000000000005,0.57,73.4,0.14468664850136242,,,185,Coventry City
+Iroegbunam,HUL,MID,5.0,0.0,0.0033958248067313423,7.374227345942201,3,,7.4 projected pts over 3 fixture(s); top 19% of MIDs,19.0,2.0,0.53,1.47,58.2,0.17010309278350516,100.0,,240,Hull City
+Mykolenko,EVE,DEF,4.6,2.5,0.03571838762682339,7.36734233539026,3,,7.4 projected pts over 3 fixture(s); top 21% of DEFs,14.0,1.0,0.38,0.62,68.6,0.15481049562682217,100.0,,233,Everton
+Robinson,FUL,DEF,4.4,1.3,-0.014338914694391768,7.365219694434239,3,,7.4 projected pts over 3 fixture(s); top 21% of DEFs,13.0,0.0,0.43,-0.43,72.0,0.1125,100.0,,254,Fulham
+Walton,IPS,GK,4.4,0.5,-0.0009156281546945766,7.350710862030589,3,,7.4 projected pts over 3 fixture(s); top 23% of GKs,6.0,0.0,0.01,-0.01,90.0,0.004,,,300,Ipswich Town
+Costinha,BHA,DEF,4.5,0.0,0.0027291052766139326,7.341732967725216,3,,7.3 projected pts over 3 fixture(s); top 21% of DEFs,14.0,0.0,0.5700000000000001,-0.5700000000000001,57.2,0.1793706293706294,,,119,Brighton
+Palacios,IPS,MID,5.0,0.1,0.0003555837493959521,7.338763633093364,3,,7.3 projected pts over 3 fixture(s); top 19% of MIDs,11.0,0.0,0.22,-0.22,77.4,0.05813953488372093,,,619,Ipswich Town
+Sadiki,SUN,MID,4.8,0.2,0.00023112943710736886,7.327439574225648,3,,7.3 projected pts over 3 fixture(s); top 19% of MIDs,10.0,0.0,0.11,-0.11,86.8,0.03525345622119816,,,545,Sunderland
+Manzambi,AVL,MID,6.2,8.5,0.452667002574782,7.294173792756282,3,,7.3 projected pts over 3 fixture(s); top 20% of MIDs; ⚠ 75% chance of playing,10.0,1.0,0.54,0.45999999999999996,72.6,0.4611570247933884,75.0,Calf injury - 75% chance of playing,53,Aston Villa
+Castagne,FUL,DEF,4.5,1.2,0.005822683896358715,7.292369978025465,3,,7.3 projected pts over 3 fixture(s); top 22% of DEFs,16.0,0.0,0.61,-0.61,68.4,0.18947368421052632,,,258,Fulham
+Reinildo,SUN,DEF,4.4,0.2,-0.0008267322173455886,7.2624844235288615,3,,7.3 projected pts over 3 fixture(s); top 22% of DEFs,12.0,0.0,0.060000000000000005,-0.060000000000000005,86.4,0.014583333333333335,100.0,,536,Sunderland
+Schlager,NFO,MID,5.0,0.1,0.003235812119503164,7.232878147520255,3,,7.2 projected pts over 3 fixture(s); top 20% of MIDs,12.0,1.0,0.21,0.79,76.0,0.09710526315789475,,,558,Nott'm Forest
+Osula,NEW,FWD,5.8,0.4,-0.007956186392734429,7.218797743516223,3,,7.2 projected pts over 3 fixture(s); top 16% of FWDs,13.0,1.0,0.6099999999999999,0.3900000000000001,59.2,0.24020270270270266,100.0,,465,Newcastle
+Tanaka,LEE,MID,4.9,0.3,7.111674987919043e-05,7.169840477965176,3,,7.2 projected pts over 3 fixture(s); top 20% of MIDs,10.0,0.0,0.45,-0.45,75.6,0.14047619047619045,,,345,Leeds
+Elvedi,LEE,DEF,4.5,0.1,0.0009689657171039695,7.147660923217554,3,,7.1 projected pts over 3 fixture(s); top 23% of DEFs,10.0,0.0,0.28,-0.28,71.0,0.10647887323943664,100.0,,598,Leeds
+O.Dango,BRE,MID,6.2,0.4,-0.003475831150345432,7.136116166234727,3,,7.1 projected pts over 3 fixture(s); top 21% of MIDs,17.0,2.0,1.27,0.73,52.2,0.46551724137931033,,,95,Brentford
+J.Murphy,NEW,MID,5.9,0.1,0.005742677552744627,7.109882367052652,3,,7.1 projected pts over 3 fixture(s); top 21% of MIDs,17.0,2.0,0.54,1.46,50.4,0.33928571428571425,,,457,Newcastle
+Yoro,MUN,DEF,4.8,0.5,-0.0029780139011910986,7.107615428451727,3,,7.1 projected pts over 3 fixture(s); top 23% of DEFs,4.0,0.0,0.41,-0.41,83.6,0.09473684210526316,,,420,Man Utd
+Foden,MCI,MID,6.8,2.3,-0.0949497506824541,7.081240616257207,3,,7.1 projected pts over 3 fixture(s); top 21% of MIDs,3.0,0.0,0.29,-0.29,28.8,0.9062499999999999,100.0,,398,Man City
+Jair Cunha,NFO,DEF,4.4,0.2,0.012489879197532817,7.054112260520287,3,,7.1 projected pts over 3 fixture(s); top 24% of DEFs,12.0,1.0,0.6599999999999999,0.3400000000000001,70.8,0.17033898305084746,100.0,,474,Nott'm Forest
+Janelt,BRE,MID,5.0,1.6,-0.026028730455783695,7.020182385032056,3,,7.0 projected pts over 3 fixture(s); top 22% of MIDs,7.0,0.0,0.02,-0.02,72.0,0.047499999999999994,100.0,,98,Brentford
+Christie,BOU,MID,5.0,0.0,0.00274688446408373,7.000200996423604,3,,7.0 projected pts over 3 fixture(s); top 22% of MIDs,12.0,1.0,0.24000000000000002,0.76,62.0,0.34258064516129033,100.0,,75,Bournemouth
+Amad,MUN,MID,5.7,0.3,-6.222715614429161e-05,6.984855206038037,3,,7.0 projected pts over 3 fixture(s); top 22% of MIDs,6.0,0.0,1.13,-1.13,73.2,0.32459016393442625,100.0,,431,Man Utd
+Boscagli,BHA,DEF,4.5,0.7,0.031993647851900786,6.952614851712196,3,,7.0 projected pts over 3 fixture(s); top 24% of DEFs,10.0,0.0,0.32999999999999996,-0.32999999999999996,69.0,0.1408695652173913,,,114,Brighton
+O'Nien,SUN,DEF,3.9,2.4,0.014365583475596464,6.809960897914452,3,,6.8 projected pts over 3 fixture(s); top 25% of DEFs,18.0,1.0,0.45,0.55,60.2,0.1345514950166113,,,539,Sunderland
+Van den Berg,BRE,DEF,4.9,0.1,0.0022490672149293968,6.800282450690904,3,,6.8 projected pts over 3 fixture(s); top 25% of DEFs,13.0,0.0,0.37,-0.37,63.6,0.10471698113207546,100.0,,85,Brentford
+Slater,HUL,MID,4.5,4.3,-0.05614667402962084,6.789268237794192,3,,6.8 projected pts over 3 fixture(s); top 23% of MIDs,6.0,0.0,0.27,-0.27,83.4,0.07122302158273382,,,290,Hull City
+Dedić,NEW,DEF,4.4,1.1,-0.02701547536035746,6.773395030223705,3,,6.8 projected pts over 3 fixture(s); top 26% of DEFs,16.0,1.0,0.31,0.69,59.4,0.10606060606060605,100.0,,593,Newcastle
+Mukiele,SUN,DEF,5.3,1.4,-0.02145058968231081,6.771259714302387,3,,6.8 projected pts over 3 fixture(s); top 26% of DEFs,10.0,0.0,0.03,-0.03,64.2,0.03925233644859814,100.0,,533,Sunderland
+Berge,FUL,MID,4.8,0.3,-0.0014223349975838085,6.716299664497231,3,,6.7 projected pts over 3 fixture(s); top 23% of MIDs,7.0,0.0,0.11000000000000003,-0.11000000000000003,77.4,0.10232558139534885,,,265,Fulham
+Emersonn,IPS,FWD,5.4,2.8,-0.1664576426859801,6.646103812557437,3,,6.6 projected pts over 3 fixture(s); top 18% of FWDs,4.0,0.0,0.29,-0.29,67.0,0.3143283582089552,100.0,,316,Ipswich Town
+Munoz,LIV,MID,6.5,0.7,-0.019139295311237123,6.644626161523943,3,,6.6 projected pts over 3 fixture(s); top 23% of MIDs,1.0,0.0,0.09999999999999998,-0.09999999999999998,39.6,0.16818181818181818,100.0,,377,Liverpool
+Wissa,NEW,FWD,5.9,8.3,-0.5518659790625177,6.568502758028698,3,,6.6 projected pts over 3 fixture(s); top 19% of FWDs,4.0,0.0,0.4899999999999999,-0.4899999999999999,53.2,0.40263157894736845,,,464,Newcastle
+Florentino,IPS,MID,4.8,0.1,0.0037069605874528004,6.518274387244945,3,,6.5 projected pts over 3 fixture(s); top 24% of MIDs,14.0,1.0,0.26,0.74,73.8,0.0975609756097561,100.0,,571,Ipswich Town
+Diop,IPS,DEF,3.9,9.8,-0.12861464215651588,6.5131410302607815,3,,6.5 projected pts over 3 fixture(s); top 26% of DEFs,4.0,0.0,0.01,-0.01,90.0,0.012,,,259,Ipswich Town
+Estêvão,CHE,MID,6.3,0.8,-0.006062702927200983,6.481266696970874,3,,6.5 projected pts over 3 fixture(s); top 24% of MIDs,5.0,0.0,0.9199999999999999,-0.9199999999999999,31.0,0.5341935483870968,,,157,Chelsea
+Anthony,BRE,MID,5.9,0.2,-0.008436224454418965,6.461556996986353,3,,6.5 projected pts over 3 fixture(s); top 24% of MIDs,5.0,1.0,0.48999999999999994,0.51,41.2,0.3451456310679612,,,105,Brentford
+M.Sangaré,BRE,MID,5.4,5.8,-0.1419312535713943,6.440121320670995,3,,6.4 projected pts over 3 fixture(s); top 25% of MIDs,8.0,0.0,0.13,-0.13,58.4,0.06164383561643836,,,565,Brentford
+Andrés,BHA,MID,5.5,0.1,-0.0023290735585434863,6.399113066961079,3,,6.4 projected pts over 3 fixture(s); top 25% of MIDs,3.0,0.0,0.18,-0.18,68.2,0.055425219941348976,100.0,,639,Brighton
+Yirenkyi,COV,MID,4.8,0.1,-0.002000158590352231,6.380908078461896,3,,6.4 projected pts over 3 fixture(s); top 25% of MIDs,6.0,0.0,0.15,-0.15,76.4,0.040052356020942405,,,575,Coventry City
+Cash,AVL,DEF,4.3,3.6,-0.09583871005594399,6.379100720329794,3,,6.4 projected pts over 3 fixture(s); top 27% of DEFs,4.0,0.0,0.16,-0.16,72.0,0.060000000000000005,100.0,,32,Aston Villa
+White,ARS,DEF,5.4,4.2,-0.29425444221888525,6.342047815115797,3,,6.3 projected pts over 3 fixture(s); top 27% of DEFs,10.0,1.0,0.36000000000000004,0.6399999999999999,43.4,0.223963133640553,100.0,,10,Arsenal
+Kluivert,BOU,MID,5.9,1.0,0.02358409217868652,6.328460908634846,3,,6.3 projected pts over 3 fixture(s); top 26% of MIDs,15.0,2.0,0.35,1.65,44.8,0.26116071428571425,100.0,,70,Bournemouth
+Khusanov,MCI,DEF,5.3,1.2,-0.005191522741180901,6.311702481931565,3,,6.3 projected pts over 3 fixture(s); top 28% of DEFs,8.0,0.0,0.35,-0.35,56.8,0.11091549295774647,,,393,Man City
+Tielemans,MUN,MID,5.6,1.2,-0.01649019637823728,6.277904134896556,3,,6.3 projected pts over 3 fixture(s); top 26% of MIDs,7.0,1.0,0.38,0.62,50.2,0.3406374501992032,100.0,,43,Man Utd
+Khalaili,CRY,DEF,5.0,0.2,-0.005404872990818471,6.257627126603403,3,,6.3 projected pts over 3 fixture(s); top 28% of DEFs,2.0,0.0,0.0999999999999999,-0.0999999999999999,60.6,0.17821782178217818,100.0,,588,Crystal Palace
+Awoniyi,COV,FWD,5.4,0.3,0.0004622588742147377,6.234964174784047,3,,6.2 projected pts over 3 fixture(s); top 20% of FWDs,12.0,1.0,0.37,0.63,42.0,0.2785714285714286,100.0,,492,Coventry City
+Thomas-Asante,COV,FWD,5.0,0.9,-0.04068767052463182,6.200109247147862,3,,6.2 projected pts over 3 fixture(s); top 22% of FWDs,4.0,0.0,0.2,-0.2,53.6,0.10746268656716418,,,194,Coventry City
+O'Reilly,MCI,DEF,6.2,8.1,-0.07220128031484807,6.180977352252452,3,,6.2 projected pts over 3 fixture(s); top 29% of DEFs,2.0,0.0,0.5,-0.5,39.2,0.3489795918367347,100.0,,387,Man City
+Davis,IPS,DEF,4.0,6.6,-0.14234017488319964,6.1691397355802575,3,,6.2 projected pts over 3 fixture(s); top 29% of DEFs,2.0,0.0,0.1,-0.1,90.0,0.054000000000000006,,,305,Ipswich Town
+Gyökeres,ARS,FWD,7.0,3.0,-0.046136991484124784,6.088903643567965,3,,6.1 projected pts over 3 fixture(s); top 23% of FWDs,7.0,1.0,0.1,0.9,30.2,0.22052980132450334,,,25,Arsenal
+Dalot,MUN,DEF,4.7,1.2,-0.030073495605162648,6.085949420773353,3,,6.1 projected pts over 3 fixture(s); top 30% of DEFs,4.0,0.0,0.12,-0.12,73.2,0.05163934426229509,,,417,Man Utd
+Gomes,AVL,MID,5.5,0.1,0.0003911421243355473,6.082142612186242,3,,6.1 projected pts over 3 fixture(s); top 26% of MIDs,4.0,0.0,0.01,-0.01,54.6,0.0857142857142857,100.0,,54,Aston Villa
+Coyle,HUL,DEF,4.0,0.6,-0.0003555837493959521,5.999983394502156,3,,6.0 projected pts over 3 fixture(s); top 30% of DEFs,8.0,0.0,0.08,-0.08,76.0,0.03078947368421053,100.0,,280,Hull City
+Buendía,AVL,MID,5.9,1.1,-0.03838526574729303,5.986997246638703,3,,6.0 projected pts over 3 fixture(s); top 27% of MIDs,1.0,0.0,0.16,-0.16,36.4,0.44505494505494503,,,41,Aston Villa
+Röhl,EVE,MID,4.9,0.0,-0.0002844669995167617,5.961494088999183,3,,6.0 projected pts over 3 fixture(s); top 27% of MIDs,7.0,0.0,0.2,-0.2,68.4,0.060526315789473685,100.0,,246,Everton
+Mfuni,COV,DEF,4.0,0.2,0.00014223349975838086,5.919826998506368,3,,5.9 projected pts over 3 fixture(s); top 31% of DEFs,6.0,0.0,0.17,-0.17,43.4,0.1576036866359447,,,656,Coventry City
+Szoboszlai,LIV,MID,6.7,13.4,0.03318485341237723,5.919080599407403,3,,5.9 projected pts over 3 fixture(s); top 27% of MIDs,8.0,1.0,0.56,0.43999999999999995,26.2,0.6183206106870229,100.0,,368,Liverpool
+Burn,NEW,DEF,4.8,0.7,0.0009156281546945766,5.8580724130922395,3,,5.9 projected pts over 3 fixture(s); top 31% of DEFs,11.0,0.0,0.23,-0.23,54.4,0.08272058823529412,100.0,,448,Newcastle
+Gallagher,TOT,MID,5.3,0.2,-0.0031380265884192776,5.812485675575947,3,,5.8 projected pts over 3 fixture(s); top 28% of MIDs,2.0,0.0,0.6299999999999999,-0.6299999999999999,36.4,0.5637362637362637,,,519,Spurs
+Cherif,COV,FWD,5.0,0.4,-0.0200371442784619,5.798542060616741,3,,5.8 projected pts over 3 fixture(s); top 24% of FWDs,4.0,0.0,0.04,-0.04,44.6,0.16547085201793724,,,599,Coventry City
+Okafor,LEE,MID,5.7,0.3,0.007849511267915643,5.795547906546497,3,,5.8 projected pts over 3 fixture(s); top 28% of MIDs,6.0,1.0,0.75,0.25,36.2,0.42265193370165755,100.0,,336,Leeds
+Belloumi,HUL,MID,5.3,9.5,-0.33680892742784585,5.793787533624336,3,,5.8 projected pts over 3 fixture(s); top 28% of MIDs; ⚠ 75% chance of playing,9.0,1.0,0.6200000000000001,0.3799999999999999,58.2,0.3216494845360824,75.0,Hamstring injury - 75% chance of playing,286,Hull City
+Mainoo,MUN,MID,5.5,1.1,0.0013689974351744157,5.786316108585169,3,,5.8 projected pts over 3 fixture(s); top 29% of MIDs,4.0,0.0,0.28,-0.28,42.4,0.1316037735849057,100.0,,432,Man Utd
+Mendy,HUL,DEF,4.1,4.5,-0.04370124280076251,5.676605417634873,3,,5.7 projected pts over 3 fixture(s); top 32% of DEFs,6.0,0.0,0.0,0.0,54.0,0.1,100.0,,586,Hull City
+Alysson,AVL,MID,4.9,0.2,0.10487053729060117,5.646494871317939,3,,5.6 projected pts over 3 fixture(s); top 29% of MIDs,19.0,3.0,0.43000000000000005,2.57,48.4,0.16363636363636366,100.0,,52,Aston Villa
+Acheampong,CHE,DEF,4.5,0.5,-0.010943089887660426,5.63677128578038,3,,5.6 projected pts over 3 fixture(s); top 32% of DEFs; ⚠ 75% chance of playing,10.0,0.0,0.07000000000000002,-0.07000000000000002,72.0,0.025,75.0,Unspecified injury - 75% chance of playing,151,Chelsea
+Mbaye,AVL,MID,6.0,0.1,-0.0020890545277012186,5.618634621422933,3,,5.6 projected pts over 3 fixture(s); top 29% of MIDs,6.0,1.0,0.14,0.86,22.2,0.47027027027027024,,,631,Aston Villa
+Canvot,CRY,DEF,4.8,0.2,-0.002426859089627373,5.608206794074965,3,,5.6 projected pts over 3 fixture(s); top 32% of DEFs,3.0,0.0,0.02,-0.02,72.0,0.01,,,203,Crystal Palace
+O'Brien,EVE,DEF,4.8,0.3,-0.003386935212996444,5.577691853742444,3,,5.6 projected pts over 3 fixture(s); top 33% of DEFs,10.0,0.0,0.28,-0.28,41.8,0.12488038277511962,,,232,Everton
+Penders,CHE,GK,4.4,0.3,0.004924834929133937,5.548533276045171,3,,5.5 projected pts over 3 fixture(s); top 24% of GKs,8.0,0.0,0.0,0.0,57.0,0.0,,,560,Chelsea
+Willock,NEW,MID,5.0,0.5,-0.02197507571266984,5.535642243516968,3,,5.5 projected pts over 3 fixture(s); top 30% of MIDs,6.0,0.0,0.18,-0.18,56.2,0.18896797153024908,,,460,Newcastle
+Tzolis,ARS,MID,6.1,3.9,-0.04194999283498745,5.533022194944323,3,,5.5 projected pts over 3 fixture(s); top 30% of MIDs,6.0,0.0,0.6000000000000001,-0.6000000000000001,30.2,0.35761589403973515,100.0,,557,Arsenal
+Maeda,IPS,MID,5.3,0.2,-0.00378696693106689,5.528241213067063,3,,5.5 projected pts over 3 fixture(s); top 30% of MIDs,4.0,0.0,0.09999999999999999,-0.09999999999999999,50.2,0.18645418326693225,,,562,Ipswich Town
+Grimes,COV,MID,4.8,0.1,-0.0015734580910770882,5.5236280510872735,3,,5.5 projected pts over 3 fixture(s); top 31% of MIDs,4.0,0.0,0.14000000000000004,-0.14000000000000004,54.6,0.052747252747252754,,,184,Coventry City
+Hinshelwood,BHA,MID,5.9,0.6,-0.01075640841922755,5.490137324671115,3,,5.5 projected pts over 3 fixture(s); top 31% of MIDs,3.0,0.0,0.22,-0.22,18.8,1.1106382978723404,100.0,,123,Brighton
+Pau,AVL,DEF,4.4,0.3,0.005484879334432561,5.375247416765342,3,,5.4 projected pts over 3 fixture(s); top 33% of DEFs,6.0,0.0,0.37,-0.37,56.6,0.11766784452296819,100.0,,34,Aston Villa
+Clarke,IPS,MID,5.2,0.1,0.0003022461869865593,5.369540184284465,3,,5.4 projected pts over 3 fixture(s); top 31% of MIDs,10.0,1.0,0.9,0.09999999999999998,23.0,0.7278260869565217,,,313,Ipswich Town
+Jensen,BRE,MID,5.4,0.1,-0.0005956027802382197,5.366027929728093,3,,5.4 projected pts over 3 fixture(s); top 32% of MIDs,6.0,0.0,0.19,-0.19,50.0,0.0972,100.0,,97,Brentford
+Grealish,EVE,MID,6.5,0.4,-0.01617017100378092,5.290779933795049,3,,5.3 projected pts over 3 fixture(s); top 32% of MIDs,0.0,0.0,0.0,0.0,33.8,0.24497041420118346,100.0,,238,Everton
+Goretzka,AVL,MID,5.9,0.0,0.008400666079479369,5.2775129074283615,3,,5.3 projected pts over 3 fixture(s); top 32% of MIDs,10.0,1.0,0.53,0.47,33.6,0.32678571428571435,100.0,,618,Aston Villa
+Milenković,NFO,DEF,5.4,0.7,-0.0013423286539697191,5.196410720462926,3,,5.2 projected pts over 3 fixture(s); top 34% of DEFs,2.0,0.0,0.18,-0.18,54.0,0.06,100.0,,471,Nott'm Forest
+Wilson,LEE,MID,6.1,1.1,-0.018054764875579467,5.16520783044245,3,,5.2 projected pts over 3 fixture(s); top 33% of MIDs,6.0,0.0,0.35,-0.35,36.0,0.175,100.0,,260,Leeds
+Disasi,CRY,DEF,4.4,0.1,0.0019023730592683439,5.141730754925941,3,,5.1 projected pts over 3 fixture(s); top 34% of DEFs,9.0,0.0,0.34,-0.34,54.0,0.11333333333333336,100.0,,153,Crystal Palace
+Gvardiol,MCI,DEF,5.6,22.5,-2.655428323739091,5.132240724145499,3,,5.1 projected pts over 3 fixture(s); top 35% of DEFs; ⚠ 75% chance of playing,3.0,0.0,0.59,-0.59,53.2,0.2808270676691729,75.0,Unspecified injury - 75% chance of playing,391,Man City
+Lerma,CRY,MID,4.8,0.1,-0.0016445748409562783,5.128745432923639,3,,5.1 projected pts over 3 fixture(s); top 33% of MIDs,4.0,0.0,0.09,-0.09,40.0,0.35100000000000003,,,213,Crystal Palace
+Xhaka,SUN,MID,5.3,2.6,-0.15463448301856467,5.115034484897631,3,,5.1 projected pts over 3 fixture(s); top 33% of MIDs; ⚠ 75% chance of playing,8.0,0.0,0.34,-0.34,72.6,0.1462809917355372,75.0,Calf injury - 75% chance of playing,544,Sunderland
+Lavia,CHE,MID,5.0,0.2,0.0012978806852952253,5.094681395914741,3,,5.1 projected pts over 3 fixture(s); top 34% of MIDs,10.0,1.0,0.06,0.94,39.8,0.027135678391959794,,,161,Chelsea
+Nyoni,LIV,MID,4.8,0.1,0.0046848158982916695,5.084382157062403,3,,5.1 projected pts over 3 fixture(s); top 34% of MIDs,3.0,0.0,0.11,-0.11,37.0,0.13135135135135137,,,375,Liverpool
+Gudmundsson,LEE,DEF,4.5,0.1,-0.006471624239006328,5.059500062686252,3,,5.1 projected pts over 3 fixture(s); top 35% of DEFs; ⚠ 75% chance of playing,9.0,0.0,0.07,-0.07,75.8,0.042744063324538256,75.0,Hamstring injury - 75% chance of playing,331,Leeds
+Cook,BOU,MID,5.0,0.1,-0.0027024364954092357,5.05932827434337,3,,5.1 projected pts over 3 fixture(s); top 34% of MIDs,8.0,1.0,0.0,1.0,39.4,0.18730964467005073,,,71,Bournemouth
+Benitez,CRY,GK,4.5,0.1,-0.0015112309349327965,5.0346816534476115,3,,5.0 projected pts over 3 fixture(s); top 25% of GKs,1.0,0.0,0.0,0.0,54.0,0.0,,,199,Crystal Palace
+Fofana,CHE,DEF,5.0,0.3,0.011903166011029497,5.026614255978476,3,,5.0 projected pts over 3 fixture(s); top 36% of DEFs,12.0,1.0,0.22999999999999998,0.77,36.0,0.11499999999999999,100.0,,145,Chelsea
+Botman,NEW,DEF,5.0,0.7,-0.030846890260098847,5.021813283475419,3,,5.0 projected pts over 3 fixture(s); top 36% of DEFs,0.0,0.0,0.0,0.0,36.0,0.1,,,447,Newcastle
+Ngumoha,LIV,MID,5.7,0.5,-0.01180538047994561,5.0094764525599,3,,5.0 projected pts over 3 fixture(s); top 35% of MIDs,3.0,0.0,0.2,-0.2,20.6,0.26213592233009714,,,369,Liverpool
+Nketiah,CRY,FWD,5.4,0.4,-0.004311452961425919,4.998576292121131,3,,5.0 projected pts over 3 fixture(s); top 25% of FWDs,7.0,1.0,1.05,-0.050000000000000044,22.4,0.867857142857143,100.0,,224,Crystal Palace
+Stroud,HUL,MID,4.9,0.1,-0.0008889593734898802,4.952218656245272,3,,5.0 projected pts over 3 fixture(s); top 35% of MIDs,5.0,0.0,0.08,-0.08,49.8,0.050602409638554224,,,576,Hull City
+Torp,COV,MID,5.3,0.1,-3.5558374939595214e-05,4.941079314164881,3,,4.9 projected pts over 3 fixture(s); top 35% of MIDs,8.0,1.0,0.31,0.69,34.8,0.2275862068965517,,,188,Coventry City
+Flemming,IPS,FWD,5.5,0.1,-0.005351535428409079,4.9305636621746345,3,,4.9 projected pts over 3 fixture(s); top 27% of FWDs,2.0,0.0,0.19,-0.19,22.0,0.9,,,640,Ipswich Town
+Merino,ARS,MID,5.7,0.4,-0.007991744767674024,4.916396864443927,3,,4.9 projected pts over 3 fixture(s); top 36% of MIDs,5.0,0.0,0.79,-0.79,24.2,0.6619834710743802,,,17,Arsenal
+Pedro Porro,TOT,DEF,5.3,4.9,0.047772676731346164,4.908427655434899,3,,4.9 projected pts over 3 fixture(s); top 37% of DEFs,7.0,0.0,0.34,-0.34,26.8,0.2283582089552239,100.0,,499,Spurs
+Tel,TOT,MID,5.6,0.5,-0.04885720716700382,4.905841962998741,3,,4.9 projected pts over 3 fixture(s); top 36% of MIDs; ⚠ 75% chance of playing,15.0,1.0,0.7,0.30000000000000004,44.0,0.3068181818181818,75.0,Ankle injury - 75% chance of playing,514,Spurs
+Gboho,COV,MID,5.5,0.0,0.0028002220264931226,4.900311300210394,3,,4.9 projected pts over 3 fixture(s); top 36% of MIDs,10.0,1.0,0.31,0.69,28.6,0.1951048951048951,,,655,Coventry City
+Fatawu,IPS,MID,5.4,0.1,-0.001715691590835469,4.899349555194419,3,,4.9 projected pts over 3 fixture(s); top 37% of MIDs,5.0,0.0,0.44,-0.44,37.0,0.21405405405405406,100.0,,315,Ipswich Town
+Mount,MUN,MID,5.4,0.0,-0.0005333756240939282,4.8693587939745,3,,4.9 projected pts over 3 fixture(s); top 37% of MIDs,4.0,0.0,0.94,-0.94,30.8,0.5961038961038961,100.0,,430,Man Utd
+Schär,NEW,DEF,4.9,0.2,-0.004595919960942681,4.861447338623629,3,,4.9 projected pts over 3 fixture(s); top 37% of DEFs,10.0,0.0,0.15,-0.15,37.0,0.07297297297297296,100.0,,446,Newcastle
+Eze,ARS,MID,6.2,1.1,-0.029664574293357306,4.84187623242373,3,,4.8 projected pts over 3 fixture(s); top 37% of MIDs,4.0,0.0,0.36,-0.36,29.0,0.22965517241379313,,,14,Arsenal
+Thiaw,NEW,DEF,4.9,1.4,-0.0482349356055609,4.814076333441285,3,,4.8 projected pts over 3 fixture(s); top 37% of DEFs,3.0,0.0,0.0,0.0,53.0,0.02716981132075472,,,445,Newcastle
+Maddison,TOT,MID,6.2,0.6,-0.011476465511754354,4.763611576139446,3,,4.8 projected pts over 3 fixture(s); top 38% of MIDs,1.0,0.0,0.01,-0.01,26.8,0.1074626865671642,100.0,,515,Spurs
+Isidor,SUN,FWD,5.4,0.7,-0.022099530024958423,4.761557933419828,3,,4.8 projected pts over 3 fixture(s); top 28% of FWDs,2.0,0.0,0.6100000000000001,-0.6100000000000001,29.2,0.4869863013698631,100.0,,553,Sunderland
+Palestra,CHE,DEF,5.3,0.5,0.002426859089627373,4.757274446436936,3,,4.8 projected pts over 3 fixture(s); top 38% of DEFs,8.0,0.0,0.15000000000000002,-0.15000000000000002,35.6,0.07584269662921349,100.0,,152,Chelsea
+Fernandez-Pardo,NEW,FWD,5.8,0.1,-0.0024979758395065636,4.743606222830751,3,,4.7 projected pts over 3 fixture(s); top 29% of FWDs,1.0,0.0,0.09,-0.09,32.2,0.45279503105590063,100.0,,634,Newcastle
+Thomas,HUL,MID,5.5,0.0,-0.0018401459031240522,4.732805295673412,3,,4.7 projected pts over 3 fixture(s); top 38% of MIDs,0.0,0.0,0.0,0.0,30.4,0.31973684210526315,,,642,Hull City
+Chavarria,CHE,DEF,4.9,0.2,0.0018223667156542548,4.706337220170875,3,,4.7 projected pts over 3 fixture(s); top 38% of DEFs,3.0,0.0,0.12,-0.12,36.8,0.1760869565217391,100.0,,583,Chelsea
+McNeil,CRY,MID,5.3,0.1,-0.0008356218110804874,4.705128289427267,3,,4.7 projected pts over 3 fixture(s); top 38% of MIDs,5.0,0.0,0.2,-0.2,37.4,0.19732620320855615,,,241,Crystal Palace
+Gelhardt,HUL,MID,5.0,0.0,-0.0010223032795133623,4.698398366996518,3,,4.7 projected pts over 3 fixture(s); top 39% of MIDs,3.0,0.0,0.36000000000000004,-0.36000000000000004,24.2,0.8925619834710744,100.0,,340,Hull City
+Kroupi.Jr,BOU,MID,7.3,0.7,0.02322850842929057,4.6872961674038045,3,,4.7 projected pts over 3 fixture(s); top 39% of MIDs,6.0,1.0,0.29000000000000004,0.71,9.4,,100.0,,78,Bournemouth
+Guéhi,MCI,DEF,6.0,14.0,-1.3266651898088275,4.677748639601161,3,,4.7 projected pts over 3 fixture(s); top 39% of DEFs; ⚠ 75% chance of playing,0.0,0.0,0.34,-0.34,54.0,0.15666666666666668,75.0,Unspecified injury - 75% chance of playing,388,Man City
+Johnson,EVE,MID,5.8,0.1,-0.0017245811845703679,4.6703299615499665,3,,4.7 projected pts over 3 fixture(s); top 39% of MIDs,3.0,0.0,0.0,0.0,33.6,0.11249999999999995,,,209,Everton
+Elanga,NEW,MID,6.0,2.3,-0.03628732162585691,4.6505247050109055,3,,4.7 projected pts over 3 fixture(s); top 40% of MIDs,4.0,0.0,0.43,-0.43,18.6,0.4161290322580645,100.0,,454,Newcastle
+Giles,HUL,DEF,4.0,2.5,-0.05634224509178861,4.607741330426723,3,,4.6 projected pts over 3 fixture(s); top 39% of DEFs,4.0,0.0,0.07,-0.07,50.8,0.024803149606299212,,,282,Hull City
+Maatsen,AVL,DEF,4.4,0.4,0.010800856387902045,4.527290230092094,3,,4.5 projected pts over 3 fixture(s); top 40% of DEFs,4.0,0.0,0.17999999999999997,-0.17999999999999997,54.0,0.05999999999999999,100.0,,36,Aston Villa
+Maguire,MUN,DEF,4.6,5.0,-0.1804854215996504,4.496171767740298,3,,4.5 projected pts over 3 fixture(s); top 40% of DEFs; ⚠ 75% chance of playing,0.0,0.0,0.05,-0.05,81.0,0.039999999999999994,75.0,Back injury - 75% chance of playing,418,Man Utd
+L.Miley,NEW,MID,5.5,0.1,-0.0011467575918019455,4.491043488774851,3,,4.5 projected pts over 3 fixture(s); top 40% of MIDs,1.0,0.0,0.02,-0.02,35.4,0.16779661016949152,100.0,,459,Newcastle
+Talbi,SUN,MID,5.2,0.1,1.7779187469797607e-05,4.451359639923407,3,,4.5 projected pts over 3 fixture(s); top 40% of MIDs,5.0,0.0,0.61,-0.61,26.2,0.41908396946564885,,,549,Sunderland
+Nmecha,LEE,FWD,5.3,0.4,-0.009378521390318237,4.445463511450008,3,,4.4 projected pts over 3 fixture(s); top 30% of FWDs,4.0,0.0,0.30000000000000004,-0.30000000000000004,26.6,0.3451127819548872,,,347,Leeds
+Martinez,MUN,DEF,4.8,0.9,-0.025868717768555514,4.406027130813269,3,,4.4 projected pts over 3 fixture(s); top 41% of DEFs,-1.0,0.0,0.6900000000000001,-0.6900000000000001,44.4,0.2918918918918919,100.0,,419,Man Utd
+Brobbey,SUN,FWD,5.7,4.7,-0.1598171161660107,4.4026334032221195,3,,4.4 projected pts over 3 fixture(s); top 32% of FWDs; ⚠ 75% chance of playing,8.0,1.0,1.29,-0.29000000000000004,44.0,0.5277272727272727,75.0,Muscular injury - 75% chance of playing,552,Sunderland
+Andrey Santos,MUN,MID,4.7,0.5,-0.00876513942261022,4.34009007297532,3,,4.3 projected pts over 3 fixture(s); top 41% of MIDs,5.0,0.0,0.24,-0.24,49.0,0.09183673469387756,,,162,Man Utd
+Strand Larsen,CRY,FWD,5.9,0.4,-0.0028713387763723134,4.332245030444261,3,,4.3 projected pts over 3 fixture(s); top 33% of FWDs; ⚠ 75% chance of playing,2.0,0.0,0.07,-0.07,42.6,0.5830985915492958,75.0,Ankle injury - 75% chance of playing,222,Crystal Palace
+Philogene,IPS,MID,5.4,0.1,-0.0003111357807214581,4.302542028386741,3,,4.3 projected pts over 3 fixture(s); top 41% of MIDs,5.0,0.0,0.17,-0.17,48.6,0.08148148148148149,100.0,,318,Ipswich Town
+N.Angulo,SUN,MID,5.0,0.1,-0.003022461869865593,4.236121028914912,3,,4.2 projected pts over 3 fixture(s); top 41% of MIDs,4.0,0.0,0.31,-0.31,41.6,0.13413461538461538,,,551,Sunderland
+F.Kadıoğlu,BHA,DEF,4.3,1.3,-0.04291895855209142,4.1741240070323435,3,,4.2 projected pts over 3 fixture(s); top 41% of DEFs,1.0,0.0,0.0,0.0,37.0,0.029189189189189193,100.0,,113,Brighton
+Mings,AVL,DEF,4.5,0.4,-0.003742518962392396,4.122716672405759,3,,4.1 projected pts over 3 fixture(s); top 42% of DEFs,0.0,0.0,0.0,0.0,36.0,0.005,,,33,Aston Villa
+Lewis-Skelly,ARS,MID,5.3,0.5,-0.01329883222740861,4.111034505720145,3,,4.1 projected pts over 3 fixture(s); top 42% of MIDs,2.0,0.0,0.1,-0.1,31.4,0.2694267515923567,,,7,Arsenal
+Timber,CRY,MID,5.0,0.0,-0.00018668146843287486,4.05317966798179,3,,4.1 projected pts over 3 fixture(s); top 42% of MIDs,1.0,0.0,0.13,-0.13,38.8,0.16237113402061853,100.0,,644,Crystal Palace
+Touré,NEW,MID,5.7,0.1,-0.0016712436221609749,4.0498952137738415,3,,4.0 projected pts over 3 fixture(s); top 42% of MIDs,1.0,0.0,0.14999999999999997,-0.14999999999999997,13.6,,100.0,,461,Newcastle
+Hickey,BRE,DEF,4.5,0.1,-0.0007289466862617018,4.049875982235707,3,,4.0 projected pts over 3 fixture(s); top 42% of DEFs,2.0,0.0,0.07,-0.07,39.6,0.03181818181818182,,,90,Brentford
+Rodríguez,BOU,FWD,6.0,0.2,0.0018668146843287487,3.994294580001223,3,,4.0 projected pts over 3 fixture(s); top 34% of FWDs,2.0,0.0,0.41000000000000003,-0.41000000000000003,9.6,,100.0,,81,Bournemouth
+Osorio,CRY,MID,5.4,0.0,8.889593734898803e-05,3.9926691183967753,3,,4.0 projected pts over 3 fixture(s); top 43% of MIDs,6.0,1.0,0.55,0.44999999999999996,14.0,,,,647,Crystal Palace
+Longstaff,LEE,MID,4.8,0.1,-0.0004711484679496365,3.9659911096210507,3,,4.0 projected pts over 3 fixture(s); top 43% of MIDs,4.0,0.0,0.5900000000000001,-0.5900000000000001,25.0,0.4248,,,339,Leeds
+Bijol,LEE,DEF,5.0,0.5,-0.014676719256317923,3.9158027588952344,3,,3.9 projected pts over 3 fixture(s); top 42% of DEFs,8.0,0.0,0.02,-0.02,18.8,0.019148936170212766,,,327,Leeds
+Welbeck,CHE,FWD,5.8,0.7,-0.01787697300088149,3.9155795551392822,3,,3.9 projected pts over 3 fixture(s); top 35% of FWDs,3.0,0.0,0.14,-0.14,8.2,,100.0,,136,Chelsea
+Barkley,AVL,MID,5.0,0.2,-0.0028535595889025156,3.9100693656939485,3,,3.9 projected pts over 3 fixture(s); top 43% of MIDs,3.0,0.0,0.12000000000000001,-0.12000000000000001,15.2,,100.0,,46,Aston Villa
+Wood,NFO,FWD,5.7,0.7,-0.017050240783535904,3.9052557538932895,3,,3.9 projected pts over 3 fixture(s); top 37% of FWDs,2.0,0.0,0.0,0.0,9.8,,,,490,Nott'm Forest
+Koumas,LIV,MID,5.0,0.1,-0.0026935469016743374,3.8513663288030235,3,,3.9 projected pts over 3 fixture(s); top 44% of MIDs,3.0,0.0,0.0,0.0,21.6,0.13333333333333336,,,381,Liverpool
+Cho,HUL,MID,5.0,0.0,0.00014223349975838086,3.843500076003016,3,,3.8 projected pts over 3 fixture(s); top 44% of MIDs,3.0,0.0,0.5800000000000001,-0.5800000000000001,22.8,0.45789473684210535,100.0,,617,Hull City
+Henderson,CRY,GK,4.9,1.0,0.002960234713721301,3.8338999078299763,3,,3.8 projected pts over 3 fixture(s); top 27% of GKs,5.0,0.0,0.0,0.0,36.0,0.0,100.0,,198,Crystal Palace
+Diouf,BRE,DEF,4.4,0.1,-0.001760139559509963,3.8152978953551115,3,,3.8 projected pts over 3 fixture(s); top 43% of DEFs,2.0,0.0,0.060000000000000005,-0.060000000000000005,29.2,0.11712328767123285,,,620,Brentford
+Zirkzee,MUN,FWD,5.3,0.4,-0.004667036710821871,3.795499063630396,3,,3.8 projected pts over 3 fixture(s); top 38% of FWDs,6.0,1.0,0.35000000000000003,0.6499999999999999,13.8,,,,440,Man Utd
+Mason-Clark,COV,MID,5.3,0.1,-0.0011378679980670468,3.7642506110111333,3,,3.8 projected pts over 3 fixture(s); top 44% of MIDs,1.0,0.0,0.0,0.0,19.0,0.23684210526315794,100.0,,186,Coventry City
+Damsgaard,BRE,MID,5.3,0.3,-0.006000475771056692,3.7636334349930802,3,,3.8 projected pts over 3 fixture(s); top 45% of MIDs,2.0,0.0,0.3,-0.3,13.8,,100.0,,96,Brentford
+Yarmoliuk,BRE,MID,4.7,0.4,-0.004427017679979604,3.762382667685037,3,,3.8 projected pts over 3 fixture(s); top 45% of MIDs,1.0,0.0,0.0,0.0,32.6,0.0607361963190184,100.0,,102,Brentford
+Georginio,BHA,FWD,5.3,0.4,-0.01248098960379792,3.753049267594384,3,,3.8 projected pts over 3 fixture(s); top 39% of FWDs,3.0,0.0,0.36,-0.36,10.0,,100.0,,125,Brighton
+Kulusevski,TOT,MID,6.5,0.1,0.0006044923739731186,3.717038181154922,3,,3.7 projected pts over 3 fixture(s); top 45% of MIDs,3.0,0.0,0.08,-0.08,8.4,,100.0,,521,Spurs
+Diomande,NFO,DEF,5.3,0.5,-0.00735169401876131,3.7078021841498643,3,,3.7 projected pts over 3 fixture(s); top 43% of DEFs,0.0,0.0,0.0,0.0,36.0,0.04,,,581,Nott'm Forest
+Dibling,EVE,MID,5.3,0.0,-2.6668781204696407e-05,3.633163202742467,3,,3.6 projected pts over 3 fixture(s); top 46% of MIDs,3.0,0.0,0.38,-0.38,18.8,0.44042553191489364,,,245,Everton
+Yalcouyé,BHA,MID,4.4,2.7,-0.11179553081008735,3.623531602624691,3,,3.6 projected pts over 3 fixture(s); top 46% of MIDs,3.0,0.0,0.17,-0.17,17.2,,,,605,Brighton
+Rigg,SUN,MID,4.8,0.0,-0.0005067068428892317,3.601342074476034,3,,3.6 projected pts over 3 fixture(s); top 46% of MIDs,5.0,0.0,0.28,-0.28,42.4,0.1188679245283019,,,548,Sunderland
+Ahoka,SUN,MID,4.4,0.2,0.0034847207440803305,3.589280625639211,3,,3.6 projected pts over 3 fixture(s); top 47% of MIDs,4.0,0.0,0.02,-0.02,22.2,0.016216216216216217,,,613,Sunderland
+Martinez,CHE,GK,4.9,3.0,-0.060724814803093725,3.527163761777053,3,,3.5 projected pts over 3 fixture(s); top 28% of GKs; ⚠ 75% chance of playing,0.0,0.0,0.0,0.0,32.8,0.0,75.0,Head injury - 75% chance of playing,28,Chelsea
+Senesi,TOT,DEF,5.7,2.9,-0.03392268969237383,3.526590728139088,3,,3.5 projected pts over 3 fixture(s); top 44% of DEFs,0.0,0.0,0.0,0.0,17.6,,,,498,Spurs
+Maitland-Niles,EVE,DEF,4.5,1.2,-0.06848543013366037,3.5000120018184138,3,,3.5 projected pts over 3 fixture(s); top 44% of DEFs,0.0,0.0,0.0,0.0,26.2,0.3366412213740458,,,649,Everton
+Bouaddi,MCI,MID,5.5,0.2,-0.006116040489610376,3.478798971600542,3,,3.5 projected pts over 3 fixture(s); top 47% of MIDs,1.0,0.0,0.01,-0.01,30.8,0.046753246753246755,,,616,Man City
+Stach,LEE,MID,6.0,1.6,-0.11049765012479211,3.45875655295981,3,,3.5 projected pts over 3 fixture(s); top 47% of MIDs; ⚠ 50% chance of playing,2.0,0.0,0.14,-0.14,45.8,0.2947598253275109,50.0,Foot injury - 50% chance of playing,335,Leeds
+Muniz,FUL,FWD,5.3,0.3,-0.0037780773373319912,3.442901078185378,3,,3.4 projected pts over 3 fixture(s); top 41% of FWDs,9.0,1.0,0.21,0.79,11.6,,,,271,Fulham
+Mazraoui,MUN,DEF,4.3,0.4,-0.0028713387763723134,3.4178328628301067,3,,3.4 projected pts over 3 fixture(s); top 45% of DEFs,3.0,1.0,0.08,0.92,27.0,0.05333333333333333,100.0,,422,Man Utd
+Hudson-Odoi,NFO,MID,5.7,0.1,-0.0016890228096307725,3.3830555768753614,3,,3.4 projected pts over 3 fixture(s); top 48% of MIDs,1.0,0.0,0.11,-0.11,8.8,,100.0,,482,Nott'm Forest
+Meunier,SUN,DEF,4.4,0.2,-0.001306770279030124,3.3670954693303723,3,,3.4 projected pts over 3 fixture(s); top 45% of DEFs,6.0,0.0,0.03,-0.03,27.6,0.11739130434782608,100.0,,541,Sunderland
+Hackney,EVE,MID,5.3,0.1,-0.0026490989329998435,3.352395925847019,3,,3.4 projected pts over 3 fixture(s); top 48% of MIDs,3.0,0.0,0.09000000000000001,-0.09000000000000001,9.2,,100.0,,247,Everton
+Alderete,SUN,DEF,4.8,0.2,-0.004738153460701062,3.268490667214018,3,,3.3 projected pts over 3 fixture(s); top 46% of DEFs,1.0,0.0,0.03,-0.03,37.2,0.014516129032258065,100.0,,535,Sunderland
+Steur,NEW,MID,4.7,0.1,-0.0003200253744563569,3.2606843326358534,3,,3.3 projected pts over 3 fixture(s); top 48% of MIDs,5.0,0.0,0.12000000000000001,-0.12000000000000001,20.8,0.10384615384615385,,,462,Newcastle
+Dorgu,MUN,MID,5.7,0.3,0.011592030230308038,3.1820915774959913,3,,3.2 projected pts over 3 fixture(s); top 49% of MIDs; ⚠ 75% chance of playing,11.0,2.0,0.51,1.49,4.8,,75.0,Hamstring injury - 75% chance of playing,415,Man Utd
+Palacios,FUL,MID,5.3,0.1,-0.0015201205286676951,3.143127123675558,3,,3.1 projected pts over 3 fixture(s); top 49% of MIDs,6.0,1.0,0.059999999999999894,0.9400000000000001,10.0,,,,570,Fulham
+Norton-Cuffy,HUL,DEF,3.9,0.4,0.012160964229341561,3.13495556522969,3,,3.1 projected pts over 3 fixture(s); top 46% of DEFs,2.0,0.0,0.05,-0.05,26.8,0.033582089552238806,100.0,,638,Hull City
+Quenda,CHE,MID,5.2,0.0,0.00011556471855368443,3.123775870502362,3,,3.1 projected pts over 3 fixture(s); top 49% of MIDs,5.0,0.0,0.05,-0.05,16.8,,100.0,,164,Chelsea
+Adli,BOU,MID,4.8,0.0,0.0014578933725234037,3.078187289781495,3,,3.1 projected pts over 3 fixture(s); top 50% of MIDs,10.0,1.0,0.38,0.62,4.2,,100.0,,77,Bournemouth
+Gravenberch,LIV,MID,5.8,0.8,-0.03365600188032687,3.0552382872447765,3,,3.1 projected pts over 3 fixture(s); top 50% of MIDs; ⚠ 75% chance of playing,3.0,0.0,0.07,-0.07,30.2,0.09536423841059602,75.0,Foot injury - 75% chance of playing,371,Liverpool
+Hadjam,BHA,DEF,4.5,0.1,-0.0007111674987919042,3.0419673575977475,3,,3.0 projected pts over 3 fixture(s); top 47% of DEFs,1.0,0.0,0.0,0.0,7.4,,,,614,Brighton
+Gannon-Doak,BOU,MID,4.8,0.0,-0.000853400998550285,3.023556437580869,3,,3.0 projected pts over 3 fixture(s); top 51% of MIDs,1.0,0.0,0.0,0.0,14.6,,,,72,Bournemouth
+Wieffer,BHA,DEF,4.8,0.1,0.0003644733431308509,3.0145125066494063,3,,3.0 projected pts over 3 fixture(s); top 47% of DEFs,1.0,0.0,0.18,-0.18,14.2,,100.0,,130,Brighton
+Sessegnon,FUL,DEF,4.3,0.2,-0.0018579250905938498,2.9928312282124088,3,,3.0 projected pts over 3 fixture(s); top 47% of DEFs,1.0,0.0,0.03,-0.03,23.0,0.1408695652173913,100.0,,269,Fulham
+Akpom,IPS,FWD,5.0,0.8,-0.03332708691213561,2.9791975322891506,3,,3.0 projected pts over 3 fixture(s); top 42% of FWDs,3.0,0.0,0.0,0.0,8.2,,,,320,Ipswich Town
+Tete,FUL,DEF,4.4,0.2,-0.0013156598727650229,2.965844900949075,3,,3.0 projected pts over 3 fixture(s); top 48% of DEFs,3.0,0.0,0.0,0.0,24.6,0.16097560975609757,100.0,,256,Fulham
+Crooks,HUL,MID,4.4,0.5,-0.013476624102106585,2.941483126234036,3,,2.9 projected pts over 3 fixture(s); top 51% of MIDs,0.0,0.0,0.01,-0.01,35.2,0.010227272727272727,100.0,,289,Hull City
+Fofana,SUN,MID,5.4,0.0,-0.0009067385609596779,2.9388172016308025,3,,2.9 projected pts over 3 fixture(s); top 51% of MIDs,1.0,0.0,0.01,-0.01,14.2,,,,646,Sunderland
+Lukić,IPS,MID,4.9,0.1,-0.0006578299363825114,2.9375770038269264,3,,2.9 projected pts over 3 fixture(s); top 52% of MIDs,0.0,0.0,0.0,0.0,18.0,0.05,100.0,,267,Ipswich Town
+Aaronson,LEE,MID,5.2,0.4,-0.006507182613945924,2.8959687817182727,3,,2.9 projected pts over 3 fixture(s); top 52% of MIDs,4.0,0.0,0.0,0.0,17.8,,,,337,Leeds
+Wilson,BRE,FWD,5.3,0.3,-0.0043292321488957175,2.869675031256781,3,,2.9 projected pts over 3 fixture(s); top 43% of FWDs,3.0,0.0,0.18,-0.18,8.8,,,,108,Brentford
+Herrington,HUL,DEF,3.9,0.5,0.00022223984337247006,2.856764109699268,3,,2.9 projected pts over 3 fixture(s); top 48% of DEFs,5.0,0.0,0.01,-0.01,31.2,0.0057692307692307696,,,585,Hull City
+Gusto,CHE,DEF,4.8,0.7,-0.008356218110804874,2.7783347563862355,3,,2.8 projected pts over 3 fixture(s); top 49% of DEFs,2.0,0.0,0.3,-0.3,6.6,,100.0,,144,Chelsea
+Bentancur,TOT,MID,5.4,0.1,-0.00013334390602348206,2.7299706849844494,3,,2.7 projected pts over 3 fixture(s); top 52% of MIDs,1.0,0.0,0.38,-0.38,7.2,,100.0,,516,Spurs
+Yates,NFO,MID,4.4,1.0,-0.011974282760908688,2.708148070152648,3,,2.7 projected pts over 3 fixture(s); top 53% of MIDs,3.0,0.0,0.31,-0.31,24.6,0.2268292682926829,100.0,,489,Nott'm Forest
+Collins,BRE,DEF,5.4,0.8,-0.0029424555262515034,2.6892133764584227,3,,2.7 projected pts over 3 fixture(s); top 49% of DEFs,1.0,0.0,0.0,0.0,9.0,,100.0,,84,Brentford
+Thomas,COV,DEF,4.0,7.3,-0.2838625071427886,2.666173866447417,3,,2.7 projected pts over 3 fixture(s); top 50% of DEFs; ⚠ 50% chance of playing,1.0,0.0,0.04,-0.04,47.8,0.06778242677824269,50.0,Calf injury - 50% chance of playing,173,Coventry City
+Heaven,MUN,DEF,4.3,0.2,-0.002835780401432718,2.6096871375736663,3,,2.6 projected pts over 3 fixture(s); top 50% of DEFs,0.0,0.0,0.0,0.0,26.8,0.0,100.0,,421,Man Utd
+Hamer,COV,MID,5.3,0.1,-0.0006933883113221066,2.593226397385349,3,,2.6 projected pts over 3 fixture(s); top 53% of MIDs,2.0,0.0,0.1,-0.1,4.0,,,,584,Coventry City
+Matusiwa,IPS,MID,4.9,0.0,3.5558374939595214e-05,2.581112203382869,3,,2.6 projected pts over 3 fixture(s); top 53% of MIDs,5.0,1.0,0.0,1.0,8.8,,100.0,,310,Ipswich Town
+Allan,MCI,MID,6.0,0.0,-0.00014223349975838086,2.5779649345733113,3,,2.6 projected pts over 3 fixture(s); top 54% of MIDs,1.0,0.0,0.05,-0.05,4.2,,,,628,Man City
+Simms,COV,FWD,4.9,0.6,-0.019877131591233724,2.557464714280897,3,,2.6 projected pts over 3 fixture(s); top 44% of FWDs,0.0,0.0,0.0,0.0,2.4,,,,195,Coventry City
+Keane,EVE,DEF,4.7,0.6,-0.006329390739247948,2.5444048691164927,3,,2.5 projected pts over 3 fixture(s); top 51% of DEFs,2.0,0.0,0.0,0.0,19.8,0.01818181818181818,,,231,Everton
+Kalimuendo,NFO,FWD,5.4,0.0,-0.0007911738424059935,2.525285177872354,3,,2.5 projected pts over 3 fixture(s); top 46% of FWDs,1.0,0.0,0.03,-0.03,9.8,,,,493,Nott'm Forest
+Kovačić,MCI,MID,5.3,0.1,-0.0004622588742147377,2.5179634755620626,3,,2.5 projected pts over 3 fixture(s); top 54% of MIDs,0.0,0.0,0.0,0.0,9.8,,100.0,,406,Man City
+Udogie,TOT,DEF,4.4,0.3,-0.002835780401432718,2.420654788064196,3,,2.4 projected pts over 3 fixture(s); top 51% of DEFs,1.0,0.0,0.01,-0.01,17.2,,100.0,,506,Spurs
+Lacey,MUN,MID,4.9,0.1,0.005155964366241305,2.3882645788100616,3,,2.4 projected pts over 3 fixture(s); top 54% of MIDs,2.0,0.0,0.15,-0.15,7.2,,,,435,Man Utd
+Mingueza,CRY,DEF,4.3,0.0,-0.0004444796867449401,2.3840729509986818,3,,2.4 projected pts over 3 fixture(s); top 52% of DEFs,1.0,0.0,0.11,-0.11,29.0,0.06827586206896552,,,207,Crystal Palace
+Davies,TOT,DEF,3.9,1.0,-0.0111297713560933,2.361340112742737,3,,2.4 projected pts over 3 fixture(s); top 52% of DEFs,1.0,0.0,0.0,0.0,4.4,,,,508,Spurs
+Larsson,FUL,MID,5.0,0.0,1.7779187469797607e-05,2.345885904928024,3,,2.3 projected pts over 3 fixture(s); top 55% of MIDs,4.0,0.0,0.01,-0.01,13.6,,100.0,,635,Fulham
+Hincapie,ARS,DEF,5.2,0.7,-0.006142709270815072,2.3346651077304696,3,,2.3 projected pts over 3 fixture(s); top 53% of DEFs,2.0,0.0,0.0,0.0,7.0,,100.0,,9,Arsenal
+Gourna-Douath,HUL,MID,4.9,0.0,-0.00011556471855368443,2.2892758572318375,3,,2.3 projected pts over 3 fixture(s); top 55% of MIDs,1.0,0.0,0.01,-0.01,18.0,0.01,100.0,,589,Hull City
+I.Sangaré,NFO,MID,4.7,0.3,-0.003298039275647456,2.205551232312295,3,,2.2 projected pts over 3 fixture(s); top 55% of MIDs,1.0,0.0,0.0,0.0,10.2,,100.0,,488,Nott'm Forest
+Tutierov,SUN,MID,4.8,0.0,-2.6668781204696407e-05,2.0213566066510746,3,,2.0 projected pts over 3 fixture(s); top 56% of MIDs,1.0,0.0,0.02,-0.02,20.75,,,,668,Sunderland
+Danso,SUN,DEF,5.0,0.1,-0.0015112309349327965,2.0203085132417877,3,,2.0 projected pts over 3 fixture(s); top 53% of DEFs,0.0,0.0,0.0,0.0,21.2,0.22075471698113208,100.0,,501,Sunderland
+Vaz,HUL,FWD,5.0,0.1,-0.0023468527460132837,1.9763356159055534,3,,2.0 projected pts over 3 fixture(s); top 47% of FWDs,1.0,0.0,0.0,0.0,6.0,,100.0,,637,Hull City
+James,LEE,MID,4.9,0.1,-0.0009067385609596779,1.88564932684934,3,,1.9 projected pts over 3 fixture(s); top 56% of MIDs,2.0,0.0,0.03,-0.03,12.8,,100.0,,343,Leeds
+Tchaouna,COV,MID,5.3,0.1,-0.0006578299363825114,1.8668028235100356,3,,1.9 projected pts over 3 fixture(s); top 56% of MIDs,1.0,0.0,0.16,-0.16,0.8,,,,190,Coventry City
+Tsimikas,LIV,DEF,4.9,0.1,-0.0008000634361408922,1.8565695319544573,3,,1.9 projected pts over 3 fixture(s); top 53% of DEFs,2.0,0.0,0.06,-0.06,2.2,,,,364,Liverpool
+Barco,CHE,MID,5.3,0.1,-0.000853400998550285,1.8444102597197807,3,,1.8 projected pts over 3 fixture(s); top 57% of MIDs,1.0,0.0,0.51,-0.51,0.6,,,,568,Chelsea
+Wan-Bissaka,AVL,DEF,4.5,0.2,-0.005582664865516449,1.8270148070683254,3,,1.8 projected pts over 3 fixture(s); top 54% of DEFs; ⚠ 50% chance of playing,0.0,0.0,0.0,0.0,24.2,0.02231404958677686,50.0,Hamstring injury - 50% chance of playing,611,Aston Villa
+Diakité,BOU,DEF,4.9,0.1,-0.0004178109055402437,1.8205226006879092,3,,1.8 projected pts over 3 fixture(s); top 54% of DEFs,3.0,0.0,0.0,0.0,3.4,,,,62,Bournemouth
+Harwood-Bellis,AVL,DEF,4.5,0.0,0.001120088810597249,1.8180588567728257,3,,1.8 projected pts over 3 fixture(s); top 55% of DEFs,0.0,0.0,0.03,-0.03,18.0,0.03,,,630,Aston Villa
+Garnacho,AVL,MID,5.7,0.3,-0.0029424555262515034,1.8133702005014385,3,,1.8 projected pts over 3 fixture(s); top 57% of MIDs,1.0,0.0,0.14,-0.14,0.6,,,,160,Aston Villa
+Lewis,MCI,DEF,4.3,0.2,-0.0018579250905938498,1.776969323908317,3,,1.8 projected pts over 3 fixture(s); top 55% of DEFs,1.0,0.0,0.01,-0.01,9.0,,,,395,Man City
+Zubimendi,ARS,MID,5.2,0.4,-0.006578299363825113,1.7682266084151763,3,,1.8 projected pts over 3 fixture(s); top 57% of MIDs,2.0,0.0,0.01,-0.01,2.2,,100.0,,19,Arsenal
+Aina,NFO,DEF,4.2,1.4,-0.03392268969237383,1.7456751100242875,3,,1.7 projected pts over 3 fixture(s); top 56% of DEFs,1.0,0.0,0.0,0.0,25.4,0.02125984251968504,,,473,Nott'm Forest
+Gomez,LIV,DEF,4.9,0.0,0.0006400507489127138,1.7328468193265862,3,,1.7 projected pts over 3 fixture(s); top 56% of DEFs,1.0,0.0,0.0,0.0,2.8,,100.0,,359,Liverpool
+Schuster,BRE,DEF,4.5,0.4,-0.009654098796100099,1.706198999914537,3,,1.7 projected pts over 3 fixture(s); top 57% of DEFs,0.0,0.0,0.0,0.0,9.0,,100.0,,93,Brentford
+Bard,LEE,DEF,4.5,0.0,0.00027557740578186286,1.7000172024670719,3,,1.7 projected pts over 3 fixture(s); top 57% of DEFs,1.0,0.0,0.0,0.0,9.0,,,,641,Leeds
+Greaves,IPS,DEF,3.9,1.0,-0.012329866510304637,1.6830309363589058,3,,1.7 projected pts over 3 fixture(s); top 58% of DEFs,0.0,0.0,0.0,0.0,18.0,0.04,,,306,Ipswich Town
+Tosin,TOT,DEF,4.3,0.1,-0.0005956027802382197,1.681023277843654,3,,1.7 projected pts over 3 fixture(s); top 58% of DEFs,0.0,0.0,0.0,0.0,14.0,,100.0,,147,Spurs
+Onyeka,COV,MID,4.8,0.1,-0.0035291687127548244,1.6470566774124302,3,,1.6 projected pts over 3 fixture(s); top 58% of MIDs; ⚠ 50% chance of playing,1.0,0.0,0.01,-0.01,13.0,,50.0,Groin injury - 50% chance of playing,104,Coventry City
+J.Ramsey,NEW,MID,4.8,0.1,-0.0019112626530032428,1.6205314149825227,3,,1.6 projected pts over 3 fixture(s); top 58% of MIDs,-1.0,0.0,0.02,-0.02,5.6,,100.0,,456,Newcastle
+Alcaraz,EVE,MID,4.8,0.1,-0.0005244860303590294,1.600581911911762,3,,1.6 projected pts over 3 fixture(s); top 58% of MIDs,2.0,0.0,0.06,-0.06,1.8,,,,243,Everton
+Kevin,FUL,MID,5.2,0.0,-0.000764505061201297,1.591261218856767,3,,1.6 projected pts over 3 fixture(s); top 59% of MIDs,0.0,0.0,0.0,0.0,2.8,,,,263,Fulham
+Netz,NFO,DEF,4.4,0.0,-0.00020446065590267248,1.5894515231823434,3,,1.6 projected pts over 3 fixture(s); top 58% of DEFs,1.0,0.0,0.01,-0.01,6.2,,,,478,Nott'm Forest
+Minteh,BHA,MID,5.8,0.0,0.0023646319334830815,1.5843573969050986,3,,1.6 projected pts over 3 fixture(s); top 59% of MIDs,1.0,0.0,0.02,-0.02,1.6,,100.0,,122,Brighton
+Williams-Barnett,TOT,MID,4.4,0.1,0.002195729652520004,1.5504824585928163,3,,1.6 projected pts over 3 fixture(s); top 59% of MIDs,2.0,0.0,0.42000000000000004,-0.42000000000000004,1.8,,,,601,Spurs
+Ahanor,CRY,DEF,4.5,0.0,2.6668781204696407e-05,1.4272832031756912,3,,1.4 projected pts over 3 fixture(s); top 59% of DEFs,0.0,0.0,0.0,0.0,14.0,,,,633,Crystal Palace
+George Hemmings,AVL,MID,4.4,0.7,-0.010898641918985931,1.4061635944158852,3,,1.4 projected pts over 3 fixture(s); top 60% of MIDs,1.0,0.0,0.02,-0.02,3.8,,100.0,,51,Aston Villa
+Scott,BOU,MID,5.9,2.1,-0.01715691590835469,1.4001938264603062,3,,1.4 projected pts over 3 fixture(s); top 60% of MIDs,0.0,0.0,0.0,0.0,0.0,,100.0,,69,Bournemouth
+Mouzakitis,HUL,MID,5.0,0.0,-3.5558374939595214e-05,1.3989648040048777,3,,1.4 projected pts over 3 fixture(s); top 60% of MIDs,1.0,0.0,0.01,-0.01,3.0,,,,645,Hull City
+Jocelin.T,SUN,MID,4.9,0.0,-4.4447968674494014e-05,1.3569537015373996,3,,1.4 projected pts over 3 fixture(s); top 61% of MIDs,0.0,0.0,0.0,0.0,3.4,,,,550,Sunderland
+Madjo,AVL,FWD,5.3,0.2,-0.004738153460701062,1.348422352546558,3,,1.3 projected pts over 3 fixture(s); top 48% of FWDs,1.0,0.0,0.0,0.0,2.4,,100.0,,582,Aston Villa
+Bahoya,LEE,MID,4.8,0.0,-0.0003200253744563569,1.3240649638318667,3,,1.3 projected pts over 3 fixture(s); top 61% of MIDs,1.0,0.0,0.05,-0.05,2.0,,100.0,,648,Leeds
+Brooks,BOU,MID,4.9,0.0,-0.0007378362799966006,1.3030005553466983,3,,1.3 projected pts over 3 fixture(s); top 61% of MIDs,0.0,0.0,0.0,0.0,9.0,,100.0,,74,Bournemouth
+Mosquera,ARS,DEF,5.1,1.1,-0.023397410710253648,1.2071232745351448,3,,1.2 projected pts over 3 fixture(s); top 59% of DEFs,0.0,0.0,0.0,0.0,0.0,,100.0,,11,Arsenal
+Igor Jesus,NFO,FWD,5.6,1.1,-0.013147709133915329,1.170729762955071,3,,1.2 projected pts over 3 fixture(s); top 49% of FWDs,0.0,0.0,0.0,0.0,0.6,,100.0,,491,Nott'm Forest
+Chiesa,LIV,MID,5.3,0.0,-0.0002844669995167617,1.068489209009504,3,,1.1 projected pts over 3 fixture(s); top 62% of MIDs,0.0,0.0,0.0,0.0,0.4,,100.0,,370,Liverpool
+Methalie,SUN,DEF,4.5,0.0,2.6668781204696407e-05,1.0193986273643576,3,,1.0 projected pts over 3 fixture(s); top 60% of DEFs,0.0,0.0,0.0,0.0,3.4,,100.0,,612,Sunderland
+McAidoo,MCI,MID,4.4,0.1,-0.0017868083407146591,0.9979576049335115,3,,1.0 projected pts over 3 fixture(s); top 62% of MIDs,0.0,0.0,0.07,-0.07,4.2,,,,621,Man City
+Walle Egeli,IPS,FWD,4.5,2.6,-0.10601729488240311,0.9792263140049949,3,,1.0 projected pts over 3 fixture(s); top 51% of FWDs,0.0,0.0,0.0,0.0,1.8,,,,321,Ipswich Town
+Hughes,CRY,MID,4.3,5.6,-0.06589855835680482,0.9729268126056262,3,,1.0 projected pts over 3 fixture(s); top 62% of MIDs,1.0,0.0,0.0,0.0,2.2,,,,212,Crystal Palace
+Saliba,ARS,DEF,5.9,0.4,0.08217540448540453,0.9687127275964151,3,,1.0 projected pts over 3 fixture(s); top 60% of DEFs,0.0,0.0,0.0,0.0,0.0,,100.0,,6,Arsenal
+Ángel,FUL,MID,5.0,0.0,-3.5558374939595214e-05,0.9138238908380196,3,,0.9 projected pts over 3 fixture(s); top 63% of MIDs,0.0,0.0,0.0,0.0,3.8,,,,636,Fulham
+Abraham,AVL,FWD,5.5,0.2,-0.0038047461185366878,0.8323241256474572,3,,0.8 projected pts over 3 fixture(s); top 52% of FWDs,0.0,0.0,0.0,0.0,0.0,,100.0,,56,Aston Villa
+Chilwell,CRY,DEF,4.4,0.3,-0.0045781407734728835,0.7747085888166262,3,,0.8 projected pts over 3 fixture(s); top 61% of DEFs,0.0,0.0,0.0,0.0,0.0,,100.0,,643,Crystal Palace
+Svoboda,BHA,DEF,5.0,0.1,0.0006489403426476126,0.7329074497681944,3,,0.7 projected pts over 3 fixture(s); top 61% of DEFs,0.0,0.0,0.0,0.0,0.2,,,,120,Brighton
+Rodon,LEE,DEF,4.2,0.4,-0.0003644733431308509,0.7277529566683216,3,,0.7 projected pts over 3 fixture(s); top 62% of DEFs,1.0,0.0,0.0,0.0,0.2,,100.0,,329,Leeds
+David,BHA,FWD,5.9,0.2,0.0012889910915603263,0.7085624073986648,3,,0.7 projected pts over 3 fixture(s); top 53% of FWDs,0.0,0.0,0.0,0.0,0.0,,,,594,Brighton
+Mamardashvili,LIV,GK,4.8,0.1,-0.001306770279030124,0.7082222715686407,3,,0.7 projected pts over 3 fixture(s); top 29% of GKs,0.0,0.0,0.0,0.0,0.0,,,,351,Liverpool
+Gruev,LEE,MID,5.0,0.0,5.3337562409392814e-05,0.7037044206252583,3,,0.7 projected pts over 3 fixture(s); top 63% of MIDs,1.0,0.0,0.0,0.0,0.2,,100.0,,344,Leeds
+Travers,EVE,GK,5.0,0.0,-2.6668781204696407e-05,0.6935631980340854,3,,0.7 projected pts over 3 fixture(s); top 31% of GKs,0.0,0.0,0.0,0.0,0.0,,,,227,Everton
+Guessand,CRY,MID,5.3,0.0,-0.0003644733431308509,0.6722085852416276,3,,0.7 projected pts over 3 fixture(s); top 63% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,42,Crystal Palace
+Núñez,IPS,MID,4.8,0.1,-0.0012445431228858325,0.6534426365180692,3,,0.7 projected pts over 3 fixture(s); top 64% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,309,Ipswich Town
+Nørgaard,EVE,MID,4.8,0.0,-0.0002844669995167617,0.6449427321531517,3,,0.6 projected pts over 3 fixture(s); top 64% of MIDs,0.0,0.0,0.0,0.0,1.0,,100.0,,21,Everton
+Emegha,CHE,FWD,4.9,0.1,0.000808953029875791,0.6404837862644358,3,,0.6 projected pts over 3 fixture(s); top 54% of FWDs,1.0,0.0,0.0,0.0,0.6,,100.0,,170,Chelsea
+Smith Rowe,FUL,MID,5.2,0.2,-0.002311294371073689,0.6375996995104664,3,,0.6 projected pts over 3 fixture(s); top 64% of MIDs,0.0,0.0,0.0,0.0,0.6,,100.0,,262,Fulham
+Livramento,NEW,DEF,4.8,0.0,0.00014223349975838086,0.635899096346897,3,,0.6 projected pts over 3 fixture(s); top 62% of DEFs,0.0,0.0,0.0,0.0,0.0,,100.0,,450,Newcastle
+O'Riley,BHA,MID,5.4,0.1,-0.0008178426236106899,0.6042483825836613,3,,0.6 projected pts over 3 fixture(s); top 65% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,126,Brighton
+Arrizabalaga,ARS,GK,4.9,0.1,-0.0005155964366241305,0.600957189205397,3,,0.6 projected pts over 3 fixture(s); top 33% of GKs,0.0,0.0,0.0,0.0,0.0,,,,2,Arsenal
+Meslier,ARS,GK,4.9,0.0,-0.00016001268722817846,0.600957189205397,3,,0.6 projected pts over 3 fixture(s); top 33% of GKs,0.0,0.0,0.0,0.0,0.0,,,,3,Arsenal
+Aït-Nouri,MCI,DEF,5.1,0.3,-0.0035291687127548244,0.5892510264766108,3,,0.6 projected pts over 3 fixture(s); top 63% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,392,Man City
+J.Angulo,SUN,FWD,4.5,0.7,-0.026010951268313896,0.5888847050894781,3,,0.6 projected pts over 3 fixture(s); top 56% of FWDs,0.0,0.0,0.0,0.0,1.8,,,,651,Sunderland
+De Ligt,MUN,DEF,4.9,0.0,8.889593734898803e-05,0.5756225232558823,3,,0.6 projected pts over 3 fixture(s); top 63% of DEFs,0.0,0.0,0.0,0.0,0.0,,100.0,,416,Man Utd
+Pope,NEW,GK,4.8,0.9,-0.008658464297791435,0.5664184779378013,3,,0.6 projected pts over 3 fixture(s); top 35% of GKs,0.0,0.0,0.0,0.0,0.0,,,,442,Newcastle
+Rulli,MCI,GK,4.9,0.0,-5.3337562409392814e-05,0.5644890750410108,3,,0.6 projected pts over 3 fixture(s); top 36% of GKs,0.0,0.0,0.0,0.0,0.0,,,,587,Man City
+Kesler-Hayden,COV,DEF,3.9,0.1,0.0006400507489127138,0.5587140800843811,3,,0.6 projected pts over 3 fixture(s); top 63% of DEFs,0.0,0.0,0.0,0.0,0.6,,100.0,,177,Coventry City
+Wilson,COV,GK,4.4,0.3,-0.0018490354968589509,0.5576039315214669,3,,0.6 projected pts over 3 fixture(s); top 37% of GKs,0.0,0.0,0.0,0.0,0.0,,,,172,Coventry City
+Bogarde,AVL,MID,4.9,0.1,-0.0003289149681912557,0.520718808005559,3,,0.5 projected pts over 3 fixture(s); top 65% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,35,Aston Villa
+M.Bizot,AVL,GK,4.5,0.1,-0.0005778235927684222,0.5145793350847301,3,,0.5 projected pts over 3 fixture(s); top 39% of GKs,0.0,0.0,0.0,0.0,0.0,,100.0,,29,Aston Villa
+Endo,LIV,MID,4.8,0.1,-0.0006311611551778149,0.5130129932404695,3,,0.5 projected pts over 3 fixture(s); top 65% of MIDs,0.0,0.0,0.0,0.0,0.0,,100.0,,374,Liverpool
+Gozo,CRY,MID,4.9,0.0,-7.111674987919043e-05,0.48115835574137533,3,,0.5 projected pts over 3 fixture(s); top 66% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,595,Crystal Palace
+J.Fletcher,MUN,MID,4.9,0.0,-8.889593734898803e-05,0.4780886766837063,3,,0.5 projected pts over 3 fixture(s); top 66% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,434,Man Utd
+Cissé,AVL,DEF,4.5,0.0,0.0006578299363825114,0.45409234422762,3,,0.5 projected pts over 3 fixture(s); top 64% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,672,Aston Villa
+Scherpen,IPS,GK,4.4,0.5,-0.00416032986793264,0.4462606308055409,3,,0.4 projected pts over 3 fixture(s); top 40% of GKs,0.0,0.0,0.0,0.0,0.0,,,,564,Ipswich Town
+Ömür,HUL,MID,4.8,0.0,-1.7779187469797607e-05,0.43969865591516966,3,,0.4 projected pts over 3 fixture(s); top 66% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,292,Hull City
+Darlow,MUN,GK,4.5,0.0,-0.0003022461869865593,0.43940397670904907,3,,0.4 projected pts over 3 fixture(s); top 41% of GKs,0.0,0.0,0.0,0.0,0.0,,100.0,,325,Man Utd
+King,EVE,GK,4.5,0.0,-0.00018668146843287486,0.43314121129357425,3,,0.4 projected pts over 3 fixture(s); top 43% of GKs,0.0,0.0,0.0,0.0,0.0,,,,228,Everton
+Anselmino,CHE,DEF,4.5,0.0,-4.4447968674494014e-05,0.42030899304922903,3,,0.4 projected pts over 3 fixture(s); top 64% of DEFs,0.0,0.0,0.0,0.0,0.0,,100.0,,561,Chelsea
+Bamba,NEW,MID,4.8,0.1,-0.0008800697797549815,0.4168173434902787,3,,0.4 projected pts over 3 fixture(s); top 67% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,559,Newcastle
+Valdimarsson,BRE,GK,4.4,0.1,-0.0006044923739731186,0.41653231297501825,3,,0.4 projected pts over 3 fixture(s); top 44% of GKs,0.0,0.0,0.0,0.0,0.0,,,,83,Brentford
+Butland,HUL,GK,4.4,0.1,0.0002666878120469641,0.40637823205793827,3,,0.4 projected pts over 3 fixture(s); top 45% of GKs,0.0,0.0,0.0,0.0,0.0,,100.0,,274,Hull City
+Hjertø-Dahl,HUL,MID,4.8,0.0,-0.0007378362799966006,0.40634398212756084,3,,0.4 projected pts over 3 fixture(s); top 67% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,574,Hull City
+Andersen,FUL,DEF,5.0,0.2,-0.004204777836607134,0.4058775730112886,3,,0.4 projected pts over 3 fixture(s); top 65% of DEFs,0.0,0.0,0.0,0.0,0.0,,100.0,,253,Fulham
+Osman,BHA,MID,4.9,0.0,-0.00010667512481878563,0.398696284233534,3,,0.4 projected pts over 3 fixture(s); top 67% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,600,Brighton
+Doucouré,CRY,MID,4.7,0.0,-0.0005067068428892317,0.3872729017495824,3,,0.4 projected pts over 3 fixture(s); top 68% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,218,Crystal Palace
+Gillespie,NEW,GK,4.5,0.0,-0.00029335659325166046,0.38648696629034707,3,,0.4 projected pts over 3 fixture(s); top 47% of GKs,0.0,0.0,0.0,0.0,0.0,,,,443,Newcastle
+Shepherd,COV,MID,4.4,0.2,-0.0036714022125132056,0.36239465319329545,3,,0.4 projected pts over 3 fixture(s); top 68% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,189,Coventry City
+Bentley,COV,GK,4.0,1.0,0.0013156598727650229,0.3595487030190969,3,,0.4 projected pts over 3 fixture(s); top 48% of GKs,0.0,0.0,0.0,0.0,0.0,,,,623,Coventry City
+Ji-soo,BRE,DEF,4.4,0.0,-0.00012445431228858323,0.3349783871014489,3,,0.3 projected pts over 3 fixture(s); top 65% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,92,Brentford
+Jebbison,BOU,FWD,5.0,0.1,-0.0026490989329998435,0.33446889653374845,3,,0.3 projected pts over 3 fixture(s); top 57% of FWDs,0.0,0.0,0.0,0.0,0.0,,,,608,Bournemouth
+J.Cuenca,FUL,DEF,4.4,0.0,-0.00021335024963757126,0.3117085532388532,3,,0.3 projected pts over 3 fixture(s); top 66% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,255,Fulham
+Benda,NFO,GK,4.5,0.1,-0.00020446065590267248,0.30999368343975364,3,,0.3 projected pts over 3 fixture(s); top 49% of GKs,0.0,0.0,0.0,0.0,0.0,,,,590,Nott'm Forest
+Bettinelli,MCI,GK,4.4,0.0,0.0,0.306733604809273,3,,0.3 projected pts over 3 fixture(s); top 51% of GKs,0.0,0.0,0.0,0.0,0.0,,,,386,Man City
+Di Gregorio,BOU,GK,4.5,0.0,-0.00011556471855368443,0.30657799076914705,3,,0.3 projected pts over 3 fixture(s); top 52% of GKs,0.0,0.0,0.0,0.0,0.0,,,,615,Bournemouth
+Mehmeti,IPS,MID,4.7,0.0,-0.00014223349975838086,0.30392001203230046,3,,0.3 projected pts over 3 fixture(s); top 68% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,324,Ipswich Town
+Burrowes,AVL,MID,4.4,0.5,-0.007956186392734429,0.3016513696801917,3,,0.3 projected pts over 3 fixture(s); top 69% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,50,Aston Villa
+Wright,AVL,GK,4.0,0.4,0.0013512182477046178,0.29827374407095036,3,,0.3 projected pts over 3 fixture(s); top 53% of GKs,0.0,0.0,0.0,0.0,0.0,,,,667,Aston Villa
+Ellborg,SUN,GK,4.4,0.1,-0.00023112943710736886,0.29174324577033817,3,,0.3 projected pts over 3 fixture(s); top 55% of GKs,0.0,0.0,0.0,0.0,0.0,,,,531,Sunderland
+McConnell,LIV,MID,4.4,0.2,-0.0036714022125132056,0.2915142082378137,3,,0.3 projected pts over 3 fixture(s); top 69% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,378,Liverpool
+Davies,LIV,GK,4.0,0.2,-0.0009245177484294754,0.28866825806361507,3,,0.3 projected pts over 3 fixture(s); top 57% of GKs,0.0,0.0,0.0,0.0,0.0,,,,355,Liverpool
+Woodman,LIV,GK,4.0,0.9,-0.006507182613945924,0.28866825806361507,3,,0.3 projected pts over 3 fixture(s); top 57% of GKs,0.0,0.0,0.0,0.0,0.0,,,,352,Liverpool
+Bidwell,COV,DEF,4.0,0.1,-0.0003200253744563569,0.2779947771455277,3,,0.3 projected pts over 3 fixture(s); top 66% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,178,Coventry City
+Nicoll-Jazuli,CHE,MID,4.5,0.0,0.00017779187469797606,0.2759339029637299,3,,0.3 projected pts over 3 fixture(s); top 69% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,662,Chelsea
+John,NFO,GK,4.4,0.1,-0.00016890228096307723,0.27001068562841846,3,,0.3 projected pts over 3 fixture(s); top 59% of GKs,0.0,0.0,0.0,0.0,0.0,,,,468,Nott'm Forest
+Sharman-Lowe,CHE,GK,4.0,0.1,0.002240177621194498,0.26382469260909336,3,,0.3 projected pts over 3 fixture(s); top 60% of GKs,0.0,0.0,0.0,0.0,0.0,,,,669,Chelsea
+Soler,BOU,DEF,4.0,0.2,-0.0016712436221609749,0.2630916605481815,3,,0.3 projected pts over 3 fixture(s); top 67% of DEFs,0.0,0.0,0.0,0.0,1.2,,100.0,,66,Bournemouth
+Olusesi,TOT,MID,4.4,0.8,-0.015512341067398412,0.2620529823846305,3,,0.3 projected pts over 3 fixture(s); top 70% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,524,Spurs
+Nunes,BRE,MID,4.5,0.0,0.00014223349975838086,0.2590909665263419,3,,0.3 projected pts over 3 fixture(s); top 70% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,657,Brentford
+Austin,TOT,GK,4.0,1.0,-0.003235812119503164,0.25898576569862053,3,,0.3 projected pts over 3 fixture(s); top 63% of GKs,0.0,0.0,0.0,0.0,0.0,,,,495,Spurs
+Dubravka,TOT,GK,4.0,15.2,-0.13003697715409968,0.25898576569862053,3,,0.3 projected pts over 3 fixture(s); top 63% of GKs,0.0,0.0,0.0,0.0,0.0,,,,497,Spurs
+Gunter,TOT,GK,4.0,0.0,0.018303673500156634,0.25898576569862053,3,,0.3 projected pts over 3 fixture(s); top 63% of GKs,0.0,0.0,0.0,0.0,0.0,,,,671,Spurs
+Coppola,BHA,DEF,4.5,0.0,2.6668781204696407e-05,0.25373614670672606,3,,0.3 projected pts over 3 fixture(s); top 67% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,117,Brighton
+Danns,LIV,FWD,4.5,0.2,-0.006951662300690864,0.2499432801755797,3,,0.2 projected pts over 3 fixture(s); top 58% of FWDs,0.0,0.0,0.0,0.0,0.0,,100.0,,382,Liverpool
+Mheuka,CHE,FWD,4.5,0.4,-0.008854035359959208,0.22509971472105783,3,,0.2 projected pts over 3 fixture(s); top 59% of FWDs,0.0,0.0,0.0,0.0,0.0,,,,169,Chelsea
+Drakes-Thomas,CRY,MID,4.4,0.1,-0.000764505061201297,0.22407806582040413,3,,0.2 projected pts over 3 fixture(s); top 70% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,221,Crystal Palace
+Matthews,CRY,GK,4.0,1.6,-0.009022937640922286,0.22070044021116278,3,,0.2 projected pts over 3 fixture(s); top 65% of GKs,0.0,0.0,0.0,0.0,0.0,,,,555,Crystal Palace
+Fletcher,MUN,MID,4.4,0.3,-0.005147074772506407,0.2203332064519687,3,,0.2 projected pts over 3 fixture(s); top 71% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,438,Man Utd
+Bendito Mantato,MUN,MID,4.4,0.2,-0.0024090799021575754,0.2203332064519687,3,,0.2 projected pts over 3 fixture(s); top 71% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,437,Man Utd
+Heaton,MUN,GK,4.0,0.1,0.0009778553108388684,0.21695558084272737,3,,0.2 projected pts over 3 fixture(s); top 67% of GKs,0.0,0.0,0.0,0.0,0.0,,100.0,,414,Man Utd
+Rowe,AVL,DEF,4.0,0.2,-0.0009956344983086658,0.21671981819738112,3,,0.2 projected pts over 3 fixture(s); top 68% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,606,Aston Villa
+Balcombe,BRE,GK,4.0,0.1,0.0020446065590267247,0.21657242746403954,3,,0.2 projected pts over 3 fixture(s); top 68% of GKs,0.0,0.0,0.0,0.0,0.0,,,,661,Brentford
+Zambrano,HUL,MID,4.4,0.1,-0.0010489720607180588,0.2154926175785028,3,,0.2 projected pts over 3 fixture(s); top 71% of MIDs,0.0,0.0,0.0,0.0,0.0,,100.0,,294,Hull City
+Phillips,HUL,GK,4.0,1.3,-0.007236129300207625,0.21295707632753558,3,,0.2 projected pts over 3 fixture(s); top 69% of GKs,0.0,0.0,0.0,0.0,0.0,,,,273,Hull City
+Latibeaudiere,COV,DEF,3.9,0.0,6.222715614429161e-05,0.2077177940551051,3,,0.2 projected pts over 3 fixture(s); top 68% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,179,Coventry City
+Vitor Reis,MCI,DEF,4.4,0.0,-0.00019557106216777366,0.20395464034196992,3,,0.2 projected pts over 3 fixture(s); top 68% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,396,Man City
+Mills,NEW,MID,4.5,0.0,0.00014223349975838086,0.19992501565964738,3,,0.2 projected pts over 3 fixture(s); top 72% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,665,Newcastle
+Miley,NEW,MID,4.5,0.1,-0.0008356218110804874,0.19992501565964738,3,,0.2 projected pts over 3 fixture(s); top 72% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,659,Newcastle
+Thompson,NEW,MID,4.5,0.0,8.889593734898803e-05,0.19992501565964738,3,,0.2 projected pts over 3 fixture(s); top 72% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,666,Newcastle
+Graham,EVE,MID,4.4,0.1,-0.0015023413411978978,0.19914631087257698,3,,0.2 projected pts over 3 fixture(s); top 73% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,654,Everton
+Subuloye,CHE,DEF,4.0,0.0,0.0005689339990335234,0.182270766735524,3,,0.2 projected pts over 3 fixture(s); top 69% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,670,Chelsea
+Byfield,TOT,DEF,4.0,0.1,-0.00014223349975838086,0.17743183982505112,3,,0.2 projected pts over 3 fixture(s); top 70% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,509,Spurs
+Rowswell,TOT,DEF,4.0,0.1,-0.0006133819677080174,0.17743183982505112,3,,0.2 projected pts over 3 fixture(s); top 70% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,510,Spurs
+Dowell,HUL,MID,4.3,0.2,0.0013601078414395167,0.17644365131244516,3,,0.2 projected pts over 3 fixture(s); top 73% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,288,Hull City
+Lucky,LIV,DEF,3.9,0.1,0.00024001903084226766,0.16713133437871044,3,,0.2 projected pts over 3 fixture(s); top 70% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,361,Liverpool
+Gyabi,HUL,MID,4.4,0.0,-0.00020446065590267248,0.16161946318387713,3,,0.2 projected pts over 3 fixture(s); top 73% of MIDs; ⚠ 75% chance of playing,0.0,0.0,0.0,0.0,0.0,,75.0,Thigh injury - 75% chance of playing,297,Hull City
+Cresswell,LEE,MID,4.5,0.1,-0.0009956344983086658,0.15756634506018216,3,,0.2 projected pts over 3 fixture(s); top 74% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,604,Leeds
+Ibrahim,BHA,MID,4.5,0.0,0.00016890228096307723,0.14880295323888532,3,,0.1 projected pts over 3 fixture(s); top 74% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,658,Brighton
+Taylor,IPS,MID,4.4,0.0,-0.0005422652178288269,0.14230945164698877,3,,0.1 projected pts over 3 fixture(s); top 74% of MIDs,0.0,0.0,0.0,0.0,0.0,,100.0,,312,Ipswich Town
+Button,IPS,GK,4.0,0.6,-0.001955710621677737,0.1392422349609788,3,,0.1 projected pts over 3 fixture(s); top 71% of GKs,0.0,0.0,0.0,0.0,0.0,,,,302,Ipswich Town
+Palmer,IPS,GK,4.0,3.4,-0.024970868801330738,0.1392422349609788,3,,0.1 projected pts over 3 fixture(s); top 71% of GKs,0.0,0.0,0.0,0.0,0.0,,,,301,Ipswich Town
+Fredrick,BRE,DEF,4.0,0.0,0.00020446065590267248,0.13501850159047024,3,,0.1 projected pts over 3 fixture(s); top 71% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,660,Brentford
+McAteer,IPS,MID,4.3,0.9,0.02021493615315988,0.13339370211505464,3,,0.1 projected pts over 3 fixture(s); top 75% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,323,Ipswich Town
+McCarthy,HUL,DEF,4.0,0.1,-0.0008800697797549815,0.13140315045396622,3,,0.1 projected pts over 3 fixture(s); top 71% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,284,Hull City
+Samba,MCI,MID,4.4,0.0,-0.0007289466862617018,0.1213690298970822,3,,0.1 projected pts over 3 fixture(s); top 75% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,653,Man City
+Salia,NEW,FWD,4.5,0.3,-0.008880704141163905,0.1183710897860783,3,,0.1 projected pts over 3 fixture(s); top 61% of FWDs,0.0,0.0,0.0,0.0,0.0,,,,664,Newcastle
+Zetterer,LEE,GK,4.0,0.7,0.0004622588742147377,0.1145161305628371,3,,0.1 projected pts over 3 fixture(s); top 74% of GKs,0.0,0.0,0.0,0.0,0.0,,,,629,Leeds
+Cairns,LEE,GK,4.0,0.2,-0.0008000634361408922,0.1145161305628371,3,,0.1 projected pts over 3 fixture(s); top 74% of GKs,0.0,0.0,0.0,0.0,0.0,,,,625,Leeds
+Dasilva,BRE,MID,4.8,0.0,-0.00017779187469797606,0.11015168842941568,3,,0.1 projected pts over 3 fixture(s); top 75% of MIDs; ⚠ 25% chance of playing,0.0,0.0,0.0,0.0,0.0,,25.0,Hamstring injury - 25% chance of playing,103,Brentford
+Oriola,BHA,MID,4.4,0.2,-0.0038491940872111816,0.10881995542755026,3,,0.1 projected pts over 3 fixture(s); top 76% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,134,Brighton
+Steele,BHA,GK,4.0,3.4,-0.05884022093129518,0.10575273874154024,3,,0.1 projected pts over 3 fixture(s); top 76% of GKs,0.0,0.0,0.0,0.0,0.0,,,,111,Brighton
+Amass,MUN,DEF,3.9,0.2,-0.0004000317180704461,0.09541865715782287,3,,0.1 projected pts over 3 fixture(s); top 72% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,424,Man Utd
+Forster,BOU,GK,4.0,3.4,-0.01157425104283824,0.0784736102828425,3,,0.1 projected pts over 3 fixture(s); top 77% of GKs,0.0,0.0,0.0,0.0,0.0,,,,58,Bournemouth
+Pivas,NEW,DEF,4.0,0.0,8.889593734898803e-05,0.0761629596470071,3,,0.1 projected pts over 3 fixture(s); top 72% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,663,Newcastle
+McNair,HUL,DEF,3.9,0.1,0.0007289466862617018,0.05861204975645172,3,,0.1 projected pts over 3 fixture(s); top 73% of DEFs,0.0,0.0,0.0,0.0,0.0,,100.0,,285,Hull City
+Lienou,LEE,DEF,4.0,0.1,-0.0007911738424059935,0.03296220468926774,3,,0.0 projected pts over 3 fixture(s); top 73% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,603,Leeds
+Kipré,IPS,DEF,3.9,0.7,-0.01016969523272423,0.017705311276074196,3,,0.0 projected pts over 3 fixture(s); top 74% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,303,Ipswich Town
+Shahar,NEW,DEF,4.0,0.1,-0.0026313197455300457,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,has joined Arouca on loan for the rest of the seaon.,609,Newcastle
+Lynch,AVL,MID,4.5,0.1,-0.0011467575918019455,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Oxford United on loan until January,607,Aston Villa
+Johnson,IPS,DEF,4.0,0.0,-0.0005689339990335234,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Stoke City on loan for the rest of the season,307,Ipswich Town
+Bailey,AVL,MID,5.4,0.0,-0.0005778235927684222,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Olympiakos permanently,44,Aston Villa
+Fábio Vieira,ARS,MID,5.5,0.0,-5.3337562409392814e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Hamburger SV permanently,23,Arsenal
+Monga,MCI,MID,4.9,0.0,-5.3337562409392814e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Swansea City on loan for the rest of the season,410,Man City
+De Fougerolles,FUL,DEF,4.0,0.1,-0.0012889910915603263,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,has joined  Real Salt Lake on loan for the rest of the seaon.,610,Fulham
+Ugarte,MUN,MID,5.0,0.0,1.7779187469797607e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,433,Man Utd
+Shaw,MUN,DEF,4.2,3.2,-0.13137930580806942,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,18.0,0.01,0.0,Unspecified injury - Unknown return date,423,Man Utd
+Fredricson,MUN,DEF,4.0,0.0,-6.222715614429161e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Lausanne-Sport permanently,425,Man Utd
+Rashford,MUN,MID,6.8,0.9,-0.040207632462947285,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.2,,0.0,Hip injury - Unknown return date,429,Man Utd
+Ansah,HUL,FWD,4.9,0.0,-0.0005422652178288269,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Back injury - Unknown return date,632,Hull City
+Hughes,HUL,DEF,3.9,0.1,-0.003520279119019926,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Groin injury - Unknown return date,278,Hull City
+Bayindir,MUN,GK,4.5,0.0,-9.778553108388683e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Celta Vigo on loan for the rest of the season,413,Man Utd
+Phillips,MCI,MID,5.0,0.0,-1.7779187469797607e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Sheffield United on loan for the rest of the season,408,Man City
+Abbott,NFO,DEF,4.0,0.1,-0.0017245811845703679,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Southampton on loan for the rest of the season,477,Nott'm Forest
+Onana,AVL,MID,4.9,0.0,-0.00013334390602348206,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,48,Aston Villa
+Sosa,CRY,DEF,4.5,0.0,-0.00018668146843287486,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined FC Cologne on loan for the rest of the season,205,Crystal Palace
+Lacroix,CHE,DEF,5.8,4.5,-0.2844047723606174,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,3.0,0.0,0.0,0.0,54.0,0.08333333333333334,0.0,Hamstring injury - Unknown return date,200,Chelsea
+D.Essugo,CHE,MID,4.5,0.1,-0.0010934200293925527,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined RC Strasbourg on loan for the rest of the season,163,Chelsea
+Pecsi,LIV,GK,4.0,0.0,-9.778553108388683e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined TSV Hartberg on loan for the rest of the season,353,Liverpool
+Jaros,LIV,GK,4.0,0.0,0.0003289149681912557,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,354,Liverpool
+Gittens,CHE,MID,5.8,0.0,-0.00033780456192615446,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Ankle injury - Unknown return date,158,Chelsea
+Frimpong,LIV,DEF,5.2,1.2,-0.03036685219841431,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,4.2,,0.0,Hamstring injury - Unknown return date,357,Liverpool
+Bradley,LIV,DEF,4.9,0.0,-0.00012445431228858323,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,360,Liverpool
+Leoni,LIV,DEF,3.9,0.0,-0.00013334390602348206,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,363,Liverpool
+Amenda,COV,DEF,3.9,0.4,-0.007698388174422363,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Calf injury - Unknown return date,182,Coventry City
+Šeško,MUN,FWD,6.9,1.0,-0.02473084977048847,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Shin injury - Unknown return date,439,Man Utd
+Mukasa,MCI,MID,4.5,0.1,-0.0010223032795133623,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,has joined West Ham on loan for the rest of the seaon.,409,Man City
+Martinelli,ARS,MID,6.3,0.1,-0.0004000317180704461,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Al Hilal permanently,18,Arsenal
+Cozier-Duberry,BHA,MID,5.0,0.0,0.0,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Middlesbrough on loan for the rest of the season,624,Brighton
+Drameh,HUL,DEF,4.0,0.0,-0.0005067068428892317,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Genoa permanently,281,Hull City
+Obi,MUN,FWD,4.5,0.6,-0.020019365090992104,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Willem II on loan for the rest of the season,441,Man Utd
+Collyer,MUN,MID,5.0,0.0,-6.222715614429161e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined West Brom permanently,436,Man Utd
+Jaouen,NEW,GK,4.4,0.0,-8.889593734898803e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Hamstring injury - Unknown return date,444,Newcastle
+B.Badiashile,CHE,DEF,4.5,0.0,-8.000634361408923e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Napoli on loan for the rest of the season,146,Chelsea
+Hato,CHE,DEF,4.5,0.5,-0.04126549411740024,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,6.0,0.0,0.01,-0.01,30.8,0.011688311688311689,0.0,Unspecified injury - Unknown return date,148,Chelsea
+Nedeljkovic,AVL,DEF,4.0,0.1,-0.0012356535291509335,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Rangers on loan for the rest of the season,39,Aston Villa
+A.García,AVL,DEF,4.0,1.1,-0.037754104592115215,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Getafe on loan for the rest of the season,38,Aston Villa
+Jacob,HUL,DEF,4.0,0.0,-8.889593734898803e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Newport County on loan until January,283,Hull City
+M.Sarr,CHE,DEF,4.5,0.0,-0.0003289149681912557,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Real Sociedad on loan for the rest of the season,150,Chelsea
+Cartwright,HUL,GK,4.0,0.0,-0.00010667512481878563,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Grimsby Town on loan for the rest of the season,275,Hull City
+Lo-Tutala,HUL,GK,4.0,0.0,-0.00024890862457716646,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Colchester United on loan for the rest of the season,276,Hull City
+Millar,HUL,MID,5.0,0.0,-0.0003200253744563569,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Birmingham on loan for the rest of the season,287,Hull City
+G.Jesus,ARS,FWD,5.9,0.1,-0.0010223032795133623,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined FC Barcelona permanently,27,Arsenal
+Henry,BRE,DEF,4.4,0.1,-0.004711484679496366,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Hip injury - Unknown return date,89,Brentford
+Nelson,ARS,MID,5.5,0.0,-2.6668781204696407e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,has departed the club as a free agent.,24,Arsenal
+Burstow,HUL,FWD,4.5,0.0,-0.0005244860303590294,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Sheffield Wednesday on loan for the rest of the season,299,Hull City
+Morita,HUL,MID,4.9,0.0,-0.0006489403426476126,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,2.0,0.0,0.0,0.0,12.2,,0.0,Groin injury - Unknown return date,563,Hull City
+Van Oevelen,IPS,GK,4.5,0.0,-0.00023112943710736886,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Valencia on loan for the rest of the season,554,Ipswich Town
+Targett,HUL,DEF,3.9,1.1,-0.024464161958441505,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Ankle injury - Unknown return date,556,Hull City
+Bakwa,NFO,MID,5.5,0.0,-2.6668781204696407e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Lille on loan for the rest of the season,485,Nott'm Forest
+Hutchinson,NFO,MID,5.4,0.1,-0.0004889276554194342,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined AC Milan on loan for the rest of the season,484,Nott'm Forest
+Dominguez,NFO,MID,4.8,0.0,-0.001795697934449558,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,14.6,,0.0,Muscular injury - Expected back 30 Dec,487,Nott'm Forest
+Baleba,MUN,MID,4.9,0.2,-0.029015633950709694,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,3.0,0.0,0.1,-0.1,46.4,0.07370689655172415,0.0,Hamstring injury - Unknown return date,131,Man Utd
+Savona,NFO,DEF,4.5,0.0,0.00011556471855368443,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,475,Nott'm Forest
+Morato,NFO,DEF,5.0,0.0,-0.00021335024963757126,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined West Ham on loan for the rest of the season,470,Nott'm Forest
+Neave,NEW,FWD,4.5,0.4,-0.009618540421160504,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Wolves on loan for the rest of the season,466,Newcastle
+Woltemade,NEW,FWD,5.9,0.4,-0.00392920043082527,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Juventus on loan for the rest of the season,463,Newcastle
+Joelinton,NEW,MID,5.4,0.0,-0.0022223984337247007,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,5.0,0.0,0.2,-0.2,55.6,0.08741007194244604,0.0,Unspecified injury - Unknown return date,458,Newcastle
+A.Murphy,NEW,DEF,4.0,0.0,-0.000764505061201297,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined FC Kaiserslautern on loan for the rest of the season,451,Newcastle
+Bindon,NFO,DEF,4.0,0.1,-0.0012267639354160349,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Charlton Athletic on loan for the rest of the season,479,Nott'm Forest
+Vicario,TOT,GK,4.5,0.1,-0.001582347684811987,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Juventus on loan for the rest of the season,494,Spurs
+Wright,COV,FWD,5.3,0.1,-0.0009511865296341719,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Thigh injury - Unknown return date,193,Coventry City
+Andrews,COV,MID,4.5,0.2,-0.003226922525768266,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Oxford United on loan for the rest of the season,192,Coventry City
+Borges Rodrigues,COV,MID,4.5,0.1,-0.0011912055604764394,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Burton Albion on loan for the rest of the season,191,Coventry City
+Eccles,COV,MID,4.8,0.0,-9.778553108388683e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Ankle injury - Unknown return date,187,Coventry City
+Souza,TOT,DEF,4.0,0.1,-0.002017937777822028,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined FC Porto on loan for the rest of the season,511,Spurs
+Harrison,LEE,MID,5.0,0.0,-8.889593734898804e-06,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined New England Revolution permanently,342,Leeds
+Tzimas,BHA,FWD,5.4,0.0,-6.222715614429161e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,137,Brighton
+Ferguson,BHA,FWD,4.9,0.0,-0.0006222715614429162,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Ankle injury - Unknown return date,139,Brighton
+Jörgensen,CHE,GK,5.0,0.0,-8.000634361408923e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined RC Strasbourg on loan for the rest of the season,141,Chelsea
+Sánchez,CHE,GK,4.9,0.5,-0.006347169926717745,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Como on loan for the rest of the season,140,Chelsea
+James,CHE,DEF,5.2,3.2,-0.08011301873890801,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,142,Chelsea
+Chalobah,CHE,DEF,5.5,0.1,-0.0004978172491543329,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Como permanently,143,Chelsea
+Spence,TOT,DEF,4.5,0.2,-0.0017690291532448618,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Internazionale permanently,505,Spurs
+Romero,TOT,DEF,5.0,0.1,-0.0004800380616845353,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Atletico Madrid permanently,500,Spurs
+Watson,BHA,MID,5.0,0.0,0.0,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Leicester City on loan for the rest of the season,133,Brighton
+Howell,BHA,MID,4.5,0.0,-0.0003911421243355473,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Leicester City on loan for the rest of the season,132,Brighton
+Watkins,AVL,FWD,7.8,2.2,-0.014641160881378328,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Al Hilal permanently,55,Aston Villa
+Echeverri,MCI,MID,4.9,0.0,-4.4447968674494014e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Benfica on loan for the rest of the season,407,Man City
+Milosavljević,BOU,DEF,4.9,0.0,6.222715614429161e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Thigh injury - Expected back 31 Oct,63,Bournemouth
+Dennis,BOU,GK,4.0,0.1,-0.001440114185053606,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined MK Dons permanently,59,Bournemouth
+J.Rak-Sakyi,CRY,MID,4.9,0.0,-3.5558374939595214e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,has joined  Kasimpasa on loan for the rest of the seaon.,219,Crystal Palace
+Cardines,CRY,DEF,4.5,0.0,-8.889593734898804e-06,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Bristol City on loan for the rest of the season,220,Crystal Palace
+Mateta,CRY,FWD,6.3,1.1,-0.02692657942300847,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.81,-0.81,20.4,1.1294117647058823,0.0,Suspended until 2 Dec,223,Crystal Palace
+Xavi,TOT,MID,5.9,0.0,8.889593734898803e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,513,Spurs
+Cairney,FUL,MID,4.9,0.0,-0.00015112309349327966,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,1.0,0.0,0.07,-0.07,7.2,,0.0,Knee injury - Expected back 21 Nov,266,Fulham
+Odobert,TOT,MID,5.5,0.0,4.4447968674494014e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,517,Spurs
+P.M.Sarr,TOT,MID,4.9,0.1,-0.0007378362799966006,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Juventus on loan for the rest of the season,518,Spurs
+Bergvall,TOT,MID,5.3,0.1,-0.0025068654332414623,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,13.0,,0.0,Knee injury - Unknown return date,520,Spurs
+Richarlison,TOT,FWD,5.9,0.5,-0.004915945335399038,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,not included in squad.,527,Spurs
+Moore,TOT,MID,5.0,0.0,-0.0005956027802382197,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined FC Köln on loan for the rest of the season,523,Spurs
+Scarlett,TOT,FWD,4.5,0.8,-0.02287292467989462,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Leyton Orient permanently,528,Spurs
+J.Araujo,BOU,DEF,4.4,0.0,-1.7779187469797607e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Thigh injury - Unknown return date,65,Bournemouth
+Mundle,SUN,MID,4.8,0.0,-5.3337562409392814e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,547,Sunderland
+Patterson,SUN,GK,4.0,0.1,-0.0012356535291509335,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Wrexham permanently,530,Sunderland
+Mateo Joseph,LEE,FWD,4.4,0.0,0.0003289149681912557,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,349,Leeds
+Piroe,LEE,FWD,5.0,0.0,-0.0007822842486710946,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined West Ham United on loan for the rest of the season,348,Leeds
+Rodrigo,MCI,MID,6.5,0.0,-3.5558374939595214e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Barcelona permanently,402,Man City
+Sávio,TOT,MID,6.4,0.3,-0.012383204072714031,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,18.0,0.38000000000000006,0.0,Muscular injury - Expected back 21 Nov,403,Spurs
+João Pedro,CHE,FWD,7.6,31.6,-2.899901041042543,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,32.2,0.5590062111801242,0.0,Thigh injury - Unknown return date,165,Chelsea
+Iling Jr,AVL,MID,5.0,0.0,-1.7779187469797607e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Bolton Wanderers on loan for the rest of the season,49,Aston Villa
+Marc Guiu,CHE,FWD,5.0,0.1,-0.002435748683362272,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined RB Leipzig permanently,168,Chelsea
+Dovin,COV,GK,4.0,0.8,-0.010658622888143664,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,not included in squad.,171,Coventry City
+Kitching,COV,DEF,4.0,0.3,-0.0036980709937179017,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Sheffield United on loan for the rest of the season,174,Coventry City
+Woolfenden,COV,DEF,3.9,0.1,-0.0008711801860200826,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,180,Coventry City
+Brau,COV,DEF,4.0,0.0,-0.0003733629368657497,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Academico de Viseu on loan for the rest of the season,181,Coventry City
+Reijnders,MCI,MID,6.0,0.0,-0.00016001268722817846,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Al Qadsiah permanently,404,Man City
+Phillips,TOT,DEF,4.5,0.0,-7.111674987919043e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Middlesbrough permanently,507,Spurs
+Yohanna,BHA,MID,4.8,0.0,-0.0003911421243355473,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Unspecified injury - Expected back 22 Nov,135,Brighton
+Enes Ünal,BOU,FWD,5.5,0.0,-0.00010667512481878563,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Getafe permanently,80,Bournemouth
+Gnonto,LEE,MID,5.0,0.0,-2.6668781204696407e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined ACF Fiorentina on loan for the rest of the season,341,Leeds
+Struijk,BHA,DEF,4.9,0.1,-0.003555837493959521,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,11.2,,0.0,Hamstring injury - Expected back 8 Nov,328,Brighton
+Bornauw,LEE,DEF,4.5,0.0,-2.6668781204696407e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Hamburg SV on loan for the rest of the season,333,Leeds
+Mitoma,BHA,MID,5.9,0.0,-0.00010667512481878563,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Hamstring injury - Expected back 22 Nov,121,Brighton
+Igor,BHA,DEF,4.5,0.0,-0.0004267004992751425,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Burnley permanently,118,Brighton
+Furo,BRE,FWD,4.4,0.6,-0.019966027528582713,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Unspecified injury - Unknown return date,107,Brentford
+Buonanotte,BHA,MID,5.0,0.0,-1.7779187469797607e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Elche on loan for the rest of the season,128,Brighton
+Hjelde,SUN,DEF,4.0,0.0,-0.0003555837493959521,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined KV Mechelen on loan for the rest of the season,538,Sunderland
+Adingra,SUN,MID,4.9,0.0,-0.00029335659325166046,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Ajax on loan for the rest of the season,546,Sunderland
+Diarra,SUN,MID,5.3,0.0,-0.0005422652178288269,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,1.0,0.0,0.0,0.0,8.4,,0.0,Muscular injury - Unknown return date,543,Sunderland
+Masuaku,SUN,DEF,4.0,0.1,-0.0015734580910770882,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Konyaspor permanently,540,Sunderland
+Ballard,SUN,DEF,4.7,0.9,-0.03184252475840751,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Hamstring injury - Unknown return date,532,Sunderland
+Seelt,SUN,DEF,4.5,0.0,-1.7779187469797607e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Swansea City on loan for the rest of the season,537,Sunderland
+Bassette,COV,FWD,4.5,0.0,-0.0005778235927684222,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined KVC Westerlo on loan for the rest of the season,197,Coventry City
+Ramsay,LIV,DEF,4.0,0.1,-0.0010845304356576538,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined St Mirren on loan for the rest of the season,365,Liverpool
+Ogbene,IPS,MID,4.9,0.0,-0.00013334390602348206,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Lincoln City on loan until January,314,Ipswich Town
+McNally,FUL,GK,4.0,0.1,-0.0011823159667415407,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined York City on loan for the rest of the season,252,Fulham
+Sanchez,BOU,DEF,4.4,0.1,-0.006693864082378798,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,3.6,,0.0,Ankle injury - Unknown return date,573,Bournemouth
+Esse,CRY,MID,5.0,0.0,-0.00012445431228858323,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Millwall on loan for the rest of the season,216,Crystal Palace
+Tomiyasu,CRY,DEF,4.3,0.2,-0.0036625126187783065,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Calf injury - Expected back 21 Nov,577,Crystal Palace
+Mudryk,TOT,MID,5.3,0.0,-0.0004000317180704461,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Ankle injury - Unknown return date,578,Spurs
+Aznou,EVE,DEF,4.0,0.1,-0.0010223032795133623,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Malaga on loan for the rest of the season,235,Everton
+Patterson,EVE,DEF,4.5,0.0,-0.00014223349975838086,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Torino permanently,234,Everton
+Bajcetic,LIV,MID,5.0,0.0,-2.6668781204696407e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Celta Vigo permanently,376,Liverpool
+Ekitiké,LIV,FWD,7.4,0.1,-0.0007911738424059935,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Achilles injury - Unknown return date,380,Liverpool
+Elliott,LIV,MID,5.4,0.0,-0.00023112943710736886,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Valencia on loan for the rest of the season,383,Liverpool
+Alleyne,MCI,DEF,5.0,0.0,-5.3337562409392814e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Burnley on loan for the rest of the season,394,Man City
+Semenyo,MCI,MID,8.2,5.5,-0.2499664862316194,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,20.6,0.2796116504854369,0.0,Knee injury - Unknown return date,397,Man City
+Beto,EVE,FWD,5.4,0.4,-0.00793840720526463,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Fiorentina permanently,248,Everton
+C.Jones,LIV,MID,5.5,0.0,-8.889593734898803e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Internazionale permanently,373,Liverpool
+Markelo,COV,FWD,5.0,0.0,-4.4447968674494014e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Shabab Al-Ahli Dubai permanently,196,Coventry City
+Nwaneri,ARS,MID,5.4,0.0,-1.7779187469797607e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Borussia Dortmund on loan for the rest of the season,22,Arsenal
+Destan,HUL,FWD,4.5,0.1,-0.0033158184631172536,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Konyaspor permanently,298,Hull City
+Akintola,HUL,MID,5.0,0.0,-0.0003022461869865593,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Omonoia FC permanently,296,Hull City
+Kamara,HUL,MID,5.0,0.0,-8.889593734898804e-06,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Portsmouth permanently,293,Hull City
+Al-Hamadi,IPS,FWD,5.0,0.0,-0.0006667195301174102,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Sheffield Wednesday on loan for the rest of the season,322,Ipswich Town
+Szmodics,IPS,MID,5.0,0.0,-2.6668781204696407e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Derby County on loan for the rest of the season,319,Ipswich Town
+Hirst,IPS,FWD,5.0,0.1,-0.0009156281546945766,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Stoke City permanently,317,Ipswich Town
+Perri,LEE,GK,4.5,0.3,-0.0025957613705904505,0.0,3,,0.0 projected pts over 3 fixture(s); top 88% of GKs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Torino on loan for the rest of the season,326,Leeds
+M.França,CRY,MID,4.9,0.0,-8.000634361408923e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Alverca on loan for the rest of the season,217,Crystal Palace
+Burns,IPS,MID,5.0,0.0,0.0,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Leicester City permanently,311,Ipswich Town
+Matazo,HUL,MID,4.5,0.0,9.778553108388683e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,291,Hull City
+Chadi Riad,CRY,DEF,4.3,0.0,2.6668781204696407e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,206,Crystal Palace
+Sarr,CRY,MID,6.2,0.5,-0.013325501008613306,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,1.4,,0.0,Groin injury - Expected back 21 Nov,208,Crystal Palace
+Carvalho,BRE,MID,5.0,0.0,-0.0013867766226442133,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knock - Expected back 23 Nov,100,Brentford
+Thiago,BRE,FWD,7.8,8.0,-0.9151836750078317,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,12.0,2.0,1.21,0.79,76.4,0.49240837696335077,0.0,Suspended until 5 Dec,106,Brentford
+Milambo,BRE,MID,5.0,0.0,2.6668781204696407e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Knee injury - Unknown return date,99,Brentford
+Saka,ARS,MID,9.4,5.5,-0.29090306538082844,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,36.0,0.315,0.0,Thigh injury - Unknown return date,12,Arsenal
+Tóth.A,BOU,MID,4.9,0.0,-0.00023112943710736886,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Hamstring injury - Unknown return date,76,Bournemouth
+Digne,AVL,DEF,4.5,0.0,-0.0003466941556610533,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Paris Saint-Germain permanently,30,Aston Villa
+Uche,CRY,FWD,5.0,0.0,0.0,0.0,3,,0.0 projected pts over 3 fixture(s); top 80% of FWDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,has returned to Getafe CF,225,Crystal Palace
+Devenny,CRY,MID,5.0,0.0,-8.889593734898803e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Stoke City permanently,215,Crystal Palace
+Azeez,BHA,MID,5.5,0.0,7.111674987919043e-05,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Hamstring injury - Expected back 8 Nov,652,Brighton
+Ruggeri,AVL,DEF,4.4,0.1,-0.001306770279030124,0.0,3,,0.0 projected pts over 3 fixture(s); top 86% of DEFs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,9.0,,0.0,Hamstring injury - Expected back 2 Jan,596,Aston Villa
+Humphreys,IPS,MID,4.5,0.0,-0.0003911421243355473,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,0.0,0.0,0.0,0.0,0.0,,0.0,Has joined Huddersfield Town on loan for the rest of the season,602,Ipswich Town
+Dowman,ARS,MID,5.3,0.1,-0.0024979758395065636,0.0,3,,0.0 projected pts over 3 fixture(s); top 87% of MIDs; ⚠ 0% chance of playing,1.0,0.0,0.01,-0.01,2.0,,0.0,Suspended until 29 Nov,20,Arsenal
+Furlong,IPS,DEF,3.9,0.5,-0.006507182613945924,-0.022013371490223598,3,,-0.0 projected pts over 3 fixture(s); top 99% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,308,Ipswich Town
+Braithwaite,MCI,DEF,3.9,0.2,0.004640367929617175,-0.03539648450318035,3,,-0.0 projected pts over 3 fixture(s); top 99% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,622,Man City
+O.Richards,NFO,DEF,3.9,0.2,0.0014045558101140109,-0.041080574083905926,3,,-0.0 projected pts over 3 fixture(s); top 100% of DEFs,0.0,0.0,0.0,0.0,0.0,,,,476,Nott'm Forest
+Zepa,FUL,MID,4.4,0.4,-0.010294149545012813,-0.05888106259249225,3,,-0.1 projected pts over 3 fixture(s); top 99% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,626,Fulham
+Lecomte,FUL,GK,4.0,1.1,-0.0034936103378152296,-0.06132746143203956,3,,-0.1 projected pts over 3 fixture(s); top 99% of GKs,0.0,0.0,0.0,0.0,0.0,,,,251,Fulham
+Reed,FUL,MID,4.3,1.0,-0.004569251179737985,-0.09793002885855001,3,,-0.1 projected pts over 3 fixture(s); top 100% of MIDs,0.0,0.0,0.0,0.0,0.0,,,,270,Fulham
+Kusi-Asare,FUL,FWD,4.3,4.2,-0.10711071491179566,-0.17948395473211948,3,,-0.2 projected pts over 3 fixture(s); top 99% of FWDs,0.0,0.0,0.0,0.0,0.0,,,,272,Fulham
