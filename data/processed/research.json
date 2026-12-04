@@ -11,19 +11,19 @@
     "coefs_per_1sd": {
       "underlying_xgi": {
         "coef": 0.3016,
-        "p": 2.6002836606651116e-36
+        "p": 2.600283660665037e-36
       },
       "luck": {
         "coef": 0.3181,
-        "p": 1.4746135776427287e-55
+        "p": 1.4746135776424339e-55
       },
       "price": {
         "coef": -0.0109,
-        "p": 0.7434494187493634
+        "p": 0.7434494187493583
       },
       "ownership": {
         "coef": -0.1997,
-        "p": 9.38932154331737e-11
+        "p": 9.389321543318053e-11
       }
     }
   },
@@ -31,20 +31,20 @@
     "r2": 0.14,
     "coefs_per_1sd": {
       "underlying_xgi": {
-        "coef": 1.4582,
-        "p": 4.781048127845803e-33
+        "coef": 1.4567,
+        "p": 5.970226751062852e-33
       },
       "luck": {
-        "coef": 0.3295,
-        "p": 3.415505632787683e-05
+        "coef": 0.3248,
+        "p": 4.522995409015348e-05
       },
       "price": {
-        "coef": 1.2867,
-        "p": 5.08600245007121e-07
+        "coef": 1.2997,
+        "p": 4.3432746757075343e-07
       },
       "ownership": {
-        "coef": 0.8295,
-        "p": 1.7168996111032914e-05
+        "coef": 0.8256,
+        "p": 1.9258319359207337e-05
       }
     }
   },
@@ -52,28 +52,28 @@
     {
       "group": "earned (returns \u2248/below xGI)",
       "n": 391,
-      "avg_next4": 17.43,
+      "avg_next4": 17.46,
       "avg_prev3": 15.18,
       "avg_luck": -0.16
     },
     {
       "group": "lucky (returns > xGI)",
       "n": 639,
-      "avg_next4": 16.9,
+      "avg_next4": 16.91,
       "avg_prev3": 22.69,
       "avg_luck": 1.56
     },
     {
       "group": "low-owned, high xGI (<5% owned)",
       "n": 1030,
-      "avg_next4": 12.69,
-      "avg_prev3": 14.43,
+      "avg_next4": 12.75,
+      "avg_prev3": 14.44,
       "avg_luck": 0.01
     }
   ],
-  "corr_luck_future_pts": 0.082,
+  "corr_luck_future_pts": 0.081,
   "headline": {
     "crowd_luck_to_xgi_ratio": 1.05,
-    "future_luck_to_xgi_ratio": 0.23
+    "future_luck_to_xgi_ratio": 0.22
   }
 }
