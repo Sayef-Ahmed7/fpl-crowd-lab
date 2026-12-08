@@ -1,5 +1,5 @@
 {
-  "sample_rows": 24520,
+  "sample_rows": 24758,
   "seasons": [
     "2023-24",
     "2024-25",
@@ -10,68 +10,68 @@
     "r2": 0.105,
     "coefs_per_1sd": {
       "underlying_xgi": {
-        "coef": 0.3016,
-        "p": 2.600283660665037e-36
+        "coef": 0.3019,
+        "p": 1.115399579654582e-36
       },
       "luck": {
-        "coef": 0.3181,
-        "p": 1.4746135776424339e-55
+        "coef": 0.3175,
+        "p": 5.973453383160943e-56
       },
       "price": {
-        "coef": -0.0109,
-        "p": 0.7434494187493583
+        "coef": -0.0138,
+        "p": 0.6778450891297132
       },
       "ownership": {
-        "coef": -0.1997,
-        "p": 9.389321543318053e-11
+        "coef": -0.1951,
+        "p": 3.167358988996322e-10
       }
     }
   },
   "q2_future_points": {
-    "r2": 0.14,
+    "r2": 0.139,
     "coefs_per_1sd": {
       "underlying_xgi": {
-        "coef": 1.4567,
-        "p": 5.970226751062852e-33
+        "coef": 1.4592,
+        "p": 1.7880994868498886e-33
       },
       "luck": {
-        "coef": 0.3248,
-        "p": 4.522995409015348e-05
+        "coef": 0.3231,
+        "p": 4.593586974242488e-05
       },
       "price": {
-        "coef": 1.2997,
-        "p": 4.3432746757075343e-07
+        "coef": 1.2991,
+        "p": 3.42695806353566e-07
       },
       "ownership": {
-        "coef": 0.8256,
-        "p": 1.9258319359207337e-05
+        "coef": 0.8156,
+        "p": 2.025237599102786e-05
       }
     }
   },
   "q3_top_buys": [
     {
       "group": "earned (returns \u2248/below xGI)",
-      "n": 391,
-      "avg_next4": 17.46,
-      "avg_prev3": 15.18,
-      "avg_luck": -0.16
+      "n": 395,
+      "avg_next4": 17.44,
+      "avg_prev3": 15.21,
+      "avg_luck": -0.17
     },
     {
       "group": "lucky (returns > xGI)",
-      "n": 639,
-      "avg_next4": 16.91,
-      "avg_prev3": 22.69,
+      "n": 645,
+      "avg_next4": 16.87,
+      "avg_prev3": 22.71,
       "avg_luck": 1.56
     },
     {
       "group": "low-owned, high xGI (<5% owned)",
-      "n": 1030,
-      "avg_next4": 12.75,
-      "avg_prev3": 14.44,
+      "n": 1040,
+      "avg_next4": 12.69,
+      "avg_prev3": 14.42,
       "avg_luck": 0.01
     }
   ],
-  "corr_luck_future_pts": 0.081,
+  "corr_luck_future_pts": 0.08,
   "headline": {
     "crowd_luck_to_xgi_ratio": 1.05,
     "future_luck_to_xgi_ratio": 0.22

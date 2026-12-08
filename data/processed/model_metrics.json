@@ -28,13 +28,13 @@
         "MAE": 1.988,
         "RMSE": 2.917,
         "rank_corr": 0.409,
-        "top20_avg_pts": 3.853
+        "top20_avg_pts": 3.816
       },
       "FPL xP": {
         "MAE": 1.996,
         "RMSE": 3.298,
         "rank_corr": 0.723,
-        "top20_avg_pts": 3.756
+        "top20_avg_pts": 3.398
       }
     },
     "2026-27": {
@@ -43,56 +43,56 @@
         "2024-25",
         "2025-26"
       ],
-      "rows": 4784,
+      "rows": 5181,
       "Ensemble (final)": {
-        "MAE": 1.773,
-        "RMSE": 2.65,
-        "rank_corr": 0.49,
-        "top20_avg_pts": 4.446
+        "MAE": 1.778,
+        "RMSE": 2.658,
+        "rank_corr": 0.489,
+        "top20_avg_pts": 4.404
       },
       "LightGBM": {
-        "MAE": 1.796,
-        "RMSE": 2.654,
-        "rank_corr": 0.483,
-        "top20_avg_pts": 4.467
+        "MAE": 1.802,
+        "RMSE": 2.662,
+        "rank_corr": 0.481,
+        "top20_avg_pts": 4.465
       },
       "Ridge": {
-        "MAE": 1.761,
-        "RMSE": 2.658,
+        "MAE": 1.765,
+        "RMSE": 2.666,
         "rank_corr": 0.486,
-        "top20_avg_pts": 4.546
+        "top20_avg_pts": 4.523
       },
       "Form (last-5 avg)": {
-        "MAE": 1.988,
-        "RMSE": 2.951,
-        "rank_corr": 0.422,
+        "MAE": 1.989,
+        "RMSE": 2.949,
+        "rank_corr": 0.425,
         "top20_avg_pts": 4.104
       }
     }
   },
   "feature_importance": {
-    "mins_r5": 0.3908,
-    "pts_r5": 0.2648,
-    "bps_r5": 0.0815,
-    "price": 0.0558,
-    "pts_per_app_season": 0.0439,
-    "xgi90_r": 0.0408,
-    "xgi_r5": 0.0358,
-    "xgc_r5": 0.0157,
-    "starts_r5": 0.0133,
+    "mins_r5": 0.3951,
+    "pts_r5": 0.2653,
+    "bps_r5": 0.0806,
+    "price": 0.0564,
+    "xgi90_r": 0.0409,
+    "pts_per_app_season": 0.0407,
+    "xgi_r5": 0.0377,
+    "xgc_r5": 0.0151,
     "opp_xg_r": 0.0123,
-    "opp_xga_r": 0.011,
-    "xg_r5": 0.0057,
-    "xa_r5": 0.0049,
-    "mins_season": 0.0049,
-    "was_home": 0.004,
-    "xg90_r": 0.0033,
+    "opp_xga_r": 0.0115,
+    "starts_r5": 0.0113,
+    "xg_r5": 0.0056,
+    "mins_season": 0.0056,
+    "xa_r5": 0.0043,
+    "was_home": 0.0036,
     "team_xga_r": 0.0032,
-    "team_xg_r": 0.0023,
+    "xg90_r": 0.0029,
+    "team_xg_r": 0.0022,
     "apps_season": 0.002,
-    "ga_r5": 0.0014,
+    "ga_r5": 0.0012,
     "cs_r5": 0.0012,
-    "pos_code": 0.0009,
-    "saves_r5": 0.0004
+    "pos_code": 0.0008,
+    "saves_r5": 0.0005
   }
 }
