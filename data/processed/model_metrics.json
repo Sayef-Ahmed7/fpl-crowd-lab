@@ -28,13 +28,13 @@
         "MAE": 1.988,
         "RMSE": 2.917,
         "rank_corr": 0.409,
-        "top20_avg_pts": 3.816
+        "top20_avg_pts": 3.853
       },
       "FPL xP": {
         "MAE": 1.996,
         "RMSE": 3.298,
         "rank_corr": 0.723,
-        "top20_avg_pts": 3.398
+        "top20_avg_pts": 3.756
       }
     },
     "2026-27": {
@@ -66,7 +66,7 @@
         "MAE": 1.989,
         "RMSE": 2.949,
         "rank_corr": 0.425,
-        "top20_avg_pts": 4.104
+        "top20_avg_pts": 4.046
       }
     }
   },
