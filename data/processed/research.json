@@ -1,5 +1,5 @@
 {
-  "sample_rows": 24758,
+  "sample_rows": 25003,
   "seasons": [
     "2023-24",
     "2024-25",
@@ -10,20 +10,20 @@
     "r2": 0.105,
     "coefs_per_1sd": {
       "underlying_xgi": {
-        "coef": 0.3019,
-        "p": 1.1153995796546297e-36
+        "coef": 0.304,
+        "p": 1.3097818237529891e-37
       },
       "luck": {
-        "coef": 0.3175,
-        "p": 5.973453383162136e-56
+        "coef": 0.3165,
+        "p": 1.8200648627741155e-56
       },
       "price": {
-        "coef": -0.0138,
-        "p": 0.677845089129718
+        "coef": -0.0156,
+        "p": 0.6350942132308957
       },
       "ownership": {
-        "coef": -0.1951,
-        "p": 3.167358988996495e-10
+        "coef": -0.1942,
+        "p": 3.360770974430243e-10
       }
     }
   },
@@ -31,49 +31,49 @@
     "r2": 0.139,
     "coefs_per_1sd": {
       "underlying_xgi": {
-        "coef": 1.4592,
-        "p": 1.7880994868498383e-33
+        "coef": 1.4565,
+        "p": 6.261372711393073e-34
       },
       "luck": {
-        "coef": 0.3231,
-        "p": 4.593586974242659e-05
+        "coef": 0.3302,
+        "p": 2.778560858312915e-05
       },
       "price": {
-        "coef": 1.2991,
-        "p": 3.4269580635355584e-07
+        "coef": 1.2971,
+        "p": 2.714711566933717e-07
       },
       "ownership": {
-        "coef": 0.8156,
-        "p": 2.025237599102911e-05
+        "coef": 0.8143,
+        "p": 1.7063301455818318e-05
       }
     }
   },
   "q3_top_buys": [
     {
       "group": "earned (returns \u2248/below xGI)",
-      "n": 395,
-      "avg_next4": 17.44,
-      "avg_prev3": 15.21,
+      "n": 402,
+      "avg_next4": 17.39,
+      "avg_prev3": 15.23,
       "avg_luck": -0.17
     },
     {
       "group": "lucky (returns > xGI)",
-      "n": 645,
-      "avg_next4": 16.87,
-      "avg_prev3": 22.71,
+      "n": 648,
+      "avg_next4": 16.89,
+      "avg_prev3": 22.73,
       "avg_luck": 1.56
     },
     {
       "group": "low-owned, high xGI (<5% owned)",
-      "n": 1040,
-      "avg_next4": 12.71,
-      "avg_prev3": 14.42,
+      "n": 1050,
+      "avg_next4": 12.69,
+      "avg_prev3": 14.43,
       "avg_luck": 0.01
     }
   ],
-  "corr_luck_future_pts": 0.08,
+  "corr_luck_future_pts": 0.081,
   "headline": {
-    "crowd_luck_to_xgi_ratio": 1.05,
-    "future_luck_to_xgi_ratio": 0.22
+    "crowd_luck_to_xgi_ratio": 1.04,
+    "future_luck_to_xgi_ratio": 0.23
   }
 }
